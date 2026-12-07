@@ -1,0 +1,4818 @@
+{
+    "addys": {
+        "JmpRsi": {
+            "address": 1328507,
+            "address_hex": "0x14457B"
+        },
+        "RawScheduler": {
+            "address": 150043224,
+            "address_hex": "0x8F17A58"
+        },
+        "RobloxModule": {
+            "address": 140702958485504,
+            "address_hex": "0x7FF7F5DC0000"
+        }
+    },
+    "cputime": "21242 ms",
+    "credit": "Dumper created by Uniqua#6289 and plusgiant5#7930",
+    "encryptions": {
+        "UDATA_META_ENC": "VMValue3"
+    },
+    "errors": [],
+    "external_offsets": {
+        "Children": {
+            "offset": 112,
+            "offset_hex": "0x70"
+        },
+        "ChildrenEnd": {
+            "offset": 120,
+            "offset_hex": "0x78"
+        },
+        "ClassDescriptor": {
+            "offset": 24,
+            "offset_hex": "0x18"
+        },
+        "DataModelChildren": {
+            "offset": 152,
+            "offset_hex": "0x98"
+        },
+        "FakeDataModelToDataModel": {
+            "offset": 504,
+            "offset_hex": "0x1F8"
+        },
+        "IsCoreScript": {
+            "offset": 416,
+            "offset_hex": "0x1A0"
+        },
+        "ModuleDetection": {
+            "offset": 412,
+            "offset_hex": "0x19C"
+        },
+        "ModuleScriptByteCode": {
+            "offset": 288,
+            "offset_hex": "0x120"
+        },
+        "Name": {
+            "offset": 104,
+            "offset_hex": "0x68"
+        },
+        "ParentPointer": {
+            "offset": 96,
+            "offset_hex": "0x60"
+        },
+        "RequireBypass": {
+            "offset": 1752,
+            "offset_hex": "0x6D8"
+        },
+        "Size": {
+            "offset": 8,
+            "offset_hex": "0x8"
+        },
+        "ValueBase": {
+            "offset": 160,
+            "offset_hex": "0xA0"
+        }
+    },
+    "gl_capability_call_sites": {
+        "caps_bitmask_compare_sites": 0,
+        "ctx_read_sites": 171,
+        "get_tls_rva": "0x8840",
+        "identity_read_sites": 3598,
+        "resolver_call_sites": 0,
+        "resolver_load_sites": 391,
+        "site_samples": [
+            {
+                "call_site_rva": "0x7893CD",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x789160",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x789557",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x789510",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7896CD",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x789680",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x789927",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7898E0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x78A35F",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x78A2C0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7A7A47",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7A7A00",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7A7D3A",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7A7D00",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7A8C60",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7A8BF0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7A8DDE",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7A8DC0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7A8E5B",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7A8E40",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7CDF79",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7CDF60",
+                "id_read": false,
+                "resolver_call": false,
+                "resolver_load": true,
+                "trace": [
+                    "0x7CDF7E: mov rdi, rax",
+                    "0x7CDF81: mov rax, [rax+0x30]",
+                    "0x7CDF85: test rax, rax",
+                    "0x7CDF88: jz 0x00000194ADEFA004",
+                    "0x7CDF8A: mov rdx, [rdi+0x18]",
+                    "0x7CDF8E: mov rcx, [rdi+0x28]",
+                    "0x7CDF92: call [0x00000194B3CABC28]",
+                    "0x7CDF98: mov [rdi+0x28], rax",
+                    "0x7CDF9C: mov qword ptr [rdi+0x30], 0x00",
+                    "0x7CDFA4: mov rcx, [rdi+0x28]",
+                    "0x7CDFA8: test cl, 0x08",
+                    "0x7CDFAB: jz 0x00000194ADEFA043",
+                    "0x7CDFAD: shr bl, 0x03",
+                    "0x7CDFB0: test bl, 0x01",
+                    "0x7CDFB3: jz 0x00000194ADEFA020",
+                    "0x7CDFB5: mov rbx, [rsp+0x50]",
+                    "0x7CDFBA: add rsp, 0x40",
+                    "0x7CDFBE: pop rdi",
+                    "0x7CDFBF: ret"
+                ]
+            },
+            {
+                "call_site_rva": "0x7CEF65",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7CEF40",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7D06D5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7D06B0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7D65F5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7D65D0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7D7215",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7D71F0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7D8B15",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7D8AF0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7D91F5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7D91D0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7DB1E5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7DB1C0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7DD60D",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7DD5C0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7DFE65",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7DFE40",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E2A09",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E29F0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E2AB5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E2AA0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E3325",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E3300",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E4505",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E44E0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E5EF9",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E5EE0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E5FA5",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E5F90",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E7A85",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E7A60",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E7F2A",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E7F10",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E8E65",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E8E40",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            },
+            {
+                "call_site_rva": "0x7E9805",
+                "caps_compare": false,
+                "ctx_read": false,
+                "fn_top_rva": "0x7E97E0",
+                "id_read": true,
+                "resolver_call": false,
+                "resolver_load": false
+            }
+        ],
+        "total_sites": 5003,
+        "verdict": "MIXED : certains checks via bitmask, d'autres via resolver -- le path depend du type de capability; installer resolver + bitmask ensemble."
+    },
+    "gl_capability_check": {
+        "caller_fn": {
+            "calls": [
+                "0x1CD6CF0",
+                "0x798A30",
+                "0x748B20"
+            ],
+            "fn_offset_hex": "0x7CDE70",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x7CDE70"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x7CDE75"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x7CDE7A"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x7CDE84"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x7CDE99"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x7CDE9D"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x7CDEA7"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x7CDEAB"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x7CDEB3"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x7CDEC2"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x7CDEC7"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x7CDECC"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x7CDF13"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x7CDF1E"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x7CDF2D"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x7CDF36"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x7CDF41"
+                }
+            ]
+        },
+        "caller_trace": [
+            "0x7CDE70: mov [rsp+0x08], rbx",
+            "0x7CDE75: mov [rsp+0x10], rbp",
+            "0x7CDE7A: mov [rsp+0x18], rsi",
+            "0x7CDE7F: push rdi",
+            "0x7CDE80: sub rsp, 0x20",
+            "0x7CDE84: mov rax, [rcx+0x30]",
+            "0x7CDE88: mov rsi, r9",
+            "0x7CDE8B: mov rbp, r8",
+            "0x7CDE8E: mov rdi, rdx",
+            "0x7CDE91: mov rbx, rcx",
+            "0x7CDE94: test rax, rax",
+            "0x7CDE97: jz 0x00000194ADEF9F13",
+            "0x7CDE99: mov rdx, [rcx+0x18]",
+            "0x7CDE9D: mov rcx, [rcx+0x28]",
+            "0x7CDEA1: call [0x00000194B3CABC28]",
+            "0x7CDEA7: mov [rbx+0x28], rax",
+            "0x7CDEAB: mov qword ptr [rbx+0x30], 0x00",
+            "0x7CDEB3: mov rcx, [rbx+0x28]",
+            "0x7CDEB7: mov rax, rcx",
+            "0x7CDEBA: and rax, rdi",
+            "0x7CDEBD: cmp rax, rdi",
+            "0x7CDEC0: jnz 0x00000194ADEF9F37",
+            "0x7CDEC2: mov rbx, [rsp+0x30]",
+            "0x7CDEC7: mov rbp, [rsp+0x38]",
+            "0x7CDECC: mov rsi, [rsp+0x40]",
+            "0x7CDED1: add rsp, 0x20",
+            "0x7CDED5: pop rdi",
+            "0x7CDED6: ret",
+            "0x7CDED7: not rcx",
+            "0x7CDEDA: xor r9d, r9d",
+            "0x7CDEDD: and rcx, rdi",
+            "0x7CDEE0: mov r8, rsi",
+            "0x7CDEE3: mov rdx, rbp",
+            "0x7CDEE6: call 0x00000194AF402D50",
+            "0x7CDEEB: int3",
+            "0x7CDEEC: int3",
+            "0x7CDEED: int3",
+            "0x7CDEEE: int3",
+            "0x7CDEEF: int3",
+            "0x7CDEF0: push rbx",
+            "0x7CDEF2: sub rsp, 0x30",
+            "0x7CDEF6: mov rax, rdx",
+            "0x7CDEF9: mov rbx, rcx",
+            "0x7CDEFC: mov rcx, rax",
+            "0x7CDEFF: lea rdx, [rsp+0x20]",
+            "0x7CDF04: call 0x00000194ADEC4A90",
+            "0x7CDF09: mov rdx, [rax]",
+            "0x7CDF0C: test rdx, rdx",
+            "0x7CDF0F: jnz 0x00000194ADEF9F8D",
+            "0x7CDF11: xor eax, eax",
+            "0x7CDF13: mov qword ptr [rbx+0x18], 0x0F",
+            "0x7CDF1B: mov [rbx], rax",
+            "0x7CDF1E: mov [rbx+0x10], rax",
+            "0x7CDF22: mov [rbx], al",
+            "0x7CDF24: mov rax, rbx",
+            "0x7CDF27: add rsp, 0x30",
+            "0x7CDF2B: pop rbx",
+            "0x7CDF2C: ret",
+            "0x7CDF2D: mov r8, [rax+0x08]",
+            "0x7CDF31: mov rcx, rbx",
+            "0x7CDF34: xor eax, eax",
+            "0x7CDF36: mov qword ptr [rbx+0x18], 0x0F",
+            "0x7CDF3E: mov [rbx], rax",
+            "0x7CDF41: mov [rbx+0x10], rax",
+            "0x7CDF45: mov [rbx], al",
+            "0x7CDF47: call 0x00000194ADE74B80",
+            "0x7CDF4C: mov rax, rbx",
+            "0x7CDF4F: add rsp, 0x30",
+            "0x7CDF53: pop rbx"
+        ],
+        "error_fn": {
+            "calls": [
+                "0x1CD66C0",
+                "0x1CD6970",
+                "0x1CD7680",
+                "0x1CD76F0",
+                "0x1CD77C0",
+                "0x1CD76F0",
+                "0x1CD57A0",
+                "0x1CD7820",
+                "0x1CD7750",
+                "0x8840",
+                "0x1CD6E90"
+            ],
+            "fn_offset_hex": "0x1CD6CF0",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x1CD6CF0"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x1CD6CF5"
+                },
+                {
+                    "disp_hex": "0x78",
+                    "insn_offset_hex": "0x1CD6D6E"
+                },
+                {
+                    "disp_hex": "0x78",
+                    "insn_offset_hex": "0x1CD6E26"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x1CD6E39"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x1CD6E43"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x1CD6E5C"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x1CD6F50"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x1CD6F55"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x1CD6F5A"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x1CD6F8B"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x1CD6FA3"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x1CD6FA7"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x1CD6FAB"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x1CD6FAF"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x1CD6FB3"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x1CD6FB8"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x1CD6FBC"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x1CD6FC4"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x1CD6FD2"
+                },
+                {
+                    "disp_hex": "0x80",
+                    "insn_offset_hex": "0x1CD6FDE"
+                },
+                {
+                    "disp_hex": "0x78",
+                    "insn_offset_hex": "0x1CD6FE9"
+                },
+                {
+                    "disp_hex": "0x48",
+                    "insn_offset_hex": "0x1CD6FF2"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x1CD6FFF"
+                }
+            ]
+        },
+        "tls_call_trace": [
+            "0x1CD6F68: mov r14, rcx",
+            "0x1CD6F6B: mov rcx, [0x00000194B5D48548]",
+            "0x1CD6F72: mov edx, 0x01",
+            "0x1CD6F77: mov rbx, r9",
+            "0x1CD6F7A: mov rsi, r8",
+            "0x1CD6F7D: call 0x00000194AD7348A0",
+            "0x1CD6F82: mov [r14], rax",
+            "0x1CD6F85: mov r8, rax",
+            "0x1CD6F88: mov rcx, rdi",
+            "0x1CD6F8B: mov [rsp+0x38], rbx",
+            "0x1CD6F90: movups xmm0, [rax]",
+            "0x1CD6F93: movups [r14+0x08], xmm0",
+            "0x1CD6F98: movsd xmm1, qword ptr [rax+0x10]",
+            "0x1CD6F9D: movsd [r14+0x18], xmm1",
+            "0x1CD6FA3: mov rax, [rax+0x28]",
+            "0x1CD6FA7: mov [r14+0x20], rax",
+            "0x1CD6FAB: mov rax, [r8+0x18]",
+            "0x1CD6FAF: mov [r14+0x28], rax",
+            "0x1CD6FB3: movzx eax, byte ptr [r8+0x20]",
+            "0x1CD6FB8: mov [r14+0x30], al",
+            "0x1CD6FBC: movzx eax, byte ptr [r8+0x20]",
+            "0x1CD6FC1: movups xmm0, [rdi]",
+            "0x1CD6FC4: mov [rsp+0x40], al",
+            "0x1CD6FC8: movsd xmm1, qword ptr [rdi+0x10]",
+            "0x1CD6FCD: call 0x00000194AF402EF0",
+            "0x1CD6FD2: mov rbx, [rsp+0x70]",
+            "0x1CD6FD7: and rsi, 0xFFFFFFFFFFFFFF00",
+            "0x1CD6FDE: mov rdi, [rsp+0x80]",
+            "0x1CD6FE6: or rax, rsi",
+            "0x1CD6FE9: mov rsi, [rsp+0x78]",
+            "0x1CD6FEE: movups [r8], xmm0",
+            "0x1CD6FF2: mov [rsp+0x48], rax",
+            "0x1CD6FF7: mov rax, r14",
+            "0x1CD6FFA: movups xmm0, [rsp+0x30]",
+            "0x1CD6FFF: mov qword ptr [rsp+0x50], 0x00",
+            "0x1CD7008: movsd xmm0, xmm1",
+            "0x1CD700C: movsd xmm1, qword ptr [rsp+0x50]",
+            "0x1CD7012: movups [r8+0x10], xmm0",
+            "0x1CD7017: movups xmm0, [rsp+0x40]",
+            "0x1CD701C: movups [r8+0x20], xmm0",
+            "0x1CD7021: movsd [r8+0x30], xmm1",
+            "0x1CD7027: add rsp, 0x60",
+            "0x1CD702B: pop r14"
+        ]
+    },
+    "gl_capability_resolver_init": {
+        "all_init_sites_sample": [
+            {
+                "init_site_rva": "0x14A972",
+                "lea_age": 1,
+                "resolver_rva": "0x16BDEC0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x14AAE2",
+                "lea_age": 1,
+                "resolver_rva": "0x16BDF60",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x14AC52",
+                "lea_age": 1,
+                "resolver_rva": "0x16BE000",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x14B9E6",
+                "lea_age": 1,
+                "resolver_rva": "0x16C0600",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1500B2",
+                "lea_age": 13,
+                "resolver_rva": "0x16C3550",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1504C2",
+                "lea_age": 13,
+                "resolver_rva": "0x16C3590",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x152D02",
+                "lea_age": 13,
+                "resolver_rva": "0x16D51A0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x152E72",
+                "lea_age": 13,
+                "resolver_rva": "0x16D5420",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x153742",
+                "lea_age": 13,
+                "resolver_rva": "0x16DF4B0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x153B52",
+                "lea_age": 13,
+                "resolver_rva": "0x16DF520",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x154012",
+                "lea_age": 13,
+                "resolver_rva": "0x16F1F60",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x154182",
+                "lea_age": 13,
+                "resolver_rva": "0x16C3550",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x154852",
+                "lea_age": 13,
+                "resolver_rva": "0x16F1FE0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1549C2",
+                "lea_age": 13,
+                "resolver_rva": "0x16F1E90",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1552E2",
+                "lea_age": 1,
+                "resolver_rva": "0x16F4430",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1555E2",
+                "lea_age": 13,
+                "resolver_rva": "0x16F4520",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x155742",
+                "lea_age": 13,
+                "resolver_rva": "0x16F4490",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x155872",
+                "lea_age": 1,
+                "resolver_rva": "0x7EC4E0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1559E2",
+                "lea_age": 1,
+                "resolver_rva": "0x7EC600",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1587E3",
+                "lea_age": 13,
+                "resolver_rva": "0x170A6E0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x15893C",
+                "lea_age": 15,
+                "resolver_rva": "0x170B360",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x158A93",
+                "lea_age": 13,
+                "resolver_rva": "0x170A9A0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x158BEC",
+                "lea_age": 15,
+                "resolver_rva": "0x170B740",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x158D0C",
+                "lea_age": 1,
+                "resolver_rva": "0x170CAF0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x158E66",
+                "lea_age": 1,
+                "resolver_rva": "0x170CB30",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x158FBC",
+                "lea_age": 1,
+                "resolver_rva": "0x170CB70",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x15910C",
+                "lea_age": 1,
+                "resolver_rva": "0x170CBB0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x15925C",
+                "lea_age": 1,
+                "resolver_rva": "0x170CBF0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x1593AC",
+                "lea_age": 1,
+                "resolver_rva": "0x170CC30",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16D5DC",
+                "lea_age": 13,
+                "resolver_rva": "0x1715400",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16D71C",
+                "lea_age": 1,
+                "resolver_rva": "0x1715760",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16D8BC",
+                "lea_age": 13,
+                "resolver_rva": "0x17157F0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16D9FC",
+                "lea_age": 1,
+                "resolver_rva": "0x1715B50",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16DB9C",
+                "lea_age": 13,
+                "resolver_rva": "0x1715BE0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16DCDC",
+                "lea_age": 1,
+                "resolver_rva": "0x1715F40",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16DE7C",
+                "lea_age": 13,
+                "resolver_rva": "0x1715FD0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16DFBC",
+                "lea_age": 1,
+                "resolver_rva": "0x1716330",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16FD9C",
+                "lea_age": 1,
+                "resolver_rva": "0x171C920",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x16FF0C",
+                "lea_age": 1,
+                "resolver_rva": "0x171C980",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x170FAC",
+                "lea_age": 1,
+                "resolver_rva": "0x171FB30",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x17111C",
+                "lea_age": 1,
+                "resolver_rva": "0x171FD10",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x171EA2",
+                "lea_age": 1,
+                "resolver_rva": "0x80B680",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172012",
+                "lea_age": 1,
+                "resolver_rva": "0x80B730",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172182",
+                "lea_age": 1,
+                "resolver_rva": "0x80B7E0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172AEB",
+                "lea_age": 15,
+                "resolver_rva": "0x17347D0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172C52",
+                "lea_age": 13,
+                "resolver_rva": "0x1734850",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172DBB",
+                "lea_age": 15,
+                "resolver_rva": "0x17348B0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x172F22",
+                "lea_age": 13,
+                "resolver_rva": "0x17348E0",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x17AEDC",
+                "lea_age": 1,
+                "resolver_rva": "0x175F880",
+                "struct_base_reg": 57
+            },
+            {
+                "init_site_rva": "0x17B042",
+                "lea_age": 1,
+                "resolver_rva": "0x175FA80",
+                "struct_base_reg": 57
+            }
+        ],
+        "note": "Le top candidate (le plus installe) est probablement le vrai resolver. Verifier son code en l'ouvrant dans un desassembleur a l'RVA affichee. Les autres candidats peuvent etre des writes a d'autres structs ayant aussi +0x30 (coincidence d'offset).",
+        "top_candidates": [
+            {
+                "install_site_count": 83,
+                "install_sites": [
+                    "0x85AB72",
+                    "0xB84319",
+                    "0xE9BB7B",
+                    "0xE9BF95",
+                    "0x105E0A0",
+                    "0x105F93A",
+                    "0x1352189",
+                    "0x136BD79",
+                    "0x13A1129",
+                    "0x13D7039",
+                    "0x174D457",
+                    "0x17C70A7",
+                    "0x1B7B20D",
+                    "0x1B7BB65",
+                    "0x1B7CB05",
+                    "0x1B7CC33",
+                    "0x1B7CD91",
+                    "0x1B7D394",
+                    "0x1F0FB3B",
+                    "0x1F0FC40",
+                    "0x1F10CF8",
+                    "0x20431D3",
+                    "0x3581FD4",
+                    "0x359D327",
+                    "0x359D45D",
+                    "0x360D1A3",
+                    "0x360DD72",
+                    "0x360DE60",
+                    "0x36B097A",
+                    "0x3893A8C",
+                    "0x3893BF2",
+                    "0x3893D38",
+                    "0x3893E79",
+                    "0x38DF7BD",
+                    "0x38DF8D2",
+                    "0x39B8C3E",
+                    "0x39E260B",
+                    "0x3A97EED",
+                    "0x3A980F4",
+                    "0x3A98236",
+                    "0x3A98378",
+                    "0x3A984BA",
+                    "0x3A985F2",
+                    "0x3A98721",
+                    "0x3EBB75B",
+                    "0x3EBB874",
+                    "0x3EBB993",
+                    "0x3F0776F",
+                    "0x40B9299",
+                    "0x41B8FE3",
+                    "0x41B90FA",
+                    "0x41BA26D",
+                    "0x41BA37D",
+                    "0x41D9623",
+                    "0x41E0E00",
+                    "0x41E0F02",
+                    "0x420A5D4",
+                    "0x420A710",
+                    "0x420A840",
+                    "0x420A976",
+                    "0x422194A",
+                    "0x436953F",
+                    "0x444B163",
+                    "0x446C09A",
+                    "0x4530B1B",
+                    "0x4543ED6",
+                    "0x4791472",
+                    "0x4798539",
+                    "0x479890E",
+                    "0x4820C55",
+                    "0x4822636",
+                    "0x4822775",
+                    "0x48290F9",
+                    "0x482CBA8",
+                    "0x482CCCE",
+                    "0x4874F15",
+                    "0x487725E",
+                    "0x48AD761",
+                    "0x48ADCE1",
+                    "0x48ADDD1",
+                    "0x48ADEC1",
+                    "0x496E3F0",
+                    "0x49D5F66"
+                ],
+                "resolver_rva": "0x85BDC0"
+            },
+            {
+                "install_site_count": 74,
+                "install_sites": [
+                    "0x5F3A97",
+                    "0x5F3B67",
+                    "0x5F3C37",
+                    "0x5F3D07",
+                    "0x60A937",
+                    "0x60AA07",
+                    "0x60AAC6",
+                    "0x60AB96",
+                    "0x60AD36",
+                    "0x60AE06",
+                    "0x60AED6",
+                    "0x60AFA6",
+                    "0x60B076",
+                    "0x60B146",
+                    "0x60B216",
+                    "0x60B2E6",
+                    "0x60B3B6",
+                    "0x60B486",
+                    "0x60C367",
+                    "0x60C437",
+                    "0x60C507",
+                    "0x60C5D7",
+                    "0x60C692",
+                    "0x60C762",
+                    "0x60D752",
+                    "0x60D822",
+                    "0x60E547",
+                    "0x60EBC2",
+                    "0x60EE12",
+                    "0x60EEE2",
+                    "0x60FF62",
+                    "0x611902",
+                    "0x6124E7",
+                    "0x6125A2",
+                    "0x612687",
+                    "0x612937",
+                    "0x613DF7",
+                    "0x615086",
+                    "0x615156",
+                    "0x615226",
+                    "0x6152F6",
+                    "0x615496",
+                    "0x615A96",
+                    "0x615B66",
+                    "0x615C36",
+                    "0x615D06",
+                    "0x615EA6",
+                    "0x615F76",
+                    "0x616046",
+                    "0x6162B6",
+                    "0x616386",
+                    "0x616456",
+                    "0x616526",
+                    "0x6165F6",
+                    "0x6169F6",
+                    "0x616AC6",
+                    "0x616E66",
+                    "0x616F36",
+                    "0x617006",
+                    "0x6171C6",
+                    "0x617296",
+                    "0x617456",
+                    "0x61791B",
+                    "0x617DC2",
+                    "0x618D97",
+                    "0x618E67",
+                    "0x6731C7",
+                    "0x673297",
+                    "0x6734E7",
+                    "0x6735B7",
+                    "0x673687",
+                    "0x673757",
+                    "0x673827",
+                    "0x6738F7"
+                ],
+                "resolver_rva": "0x2F67170"
+            },
+            {
+                "install_site_count": 33,
+                "install_sites": [
+                    "0x1E8E7CC",
+                    "0x1EC725B",
+                    "0x1EC7A7B",
+                    "0x1EC82E9",
+                    "0x1EC8AA5",
+                    "0x1ECA8F9",
+                    "0x1ECBADB",
+                    "0x1ECD1E1",
+                    "0x1ECD851",
+                    "0x1ECDEF9",
+                    "0x1ECE56F",
+                    "0x1ED8BB1",
+                    "0x1F7FD62",
+                    "0x1F95E24",
+                    "0x1F96E5F",
+                    "0x1F9871D",
+                    "0x1F98D34",
+                    "0x1FFD56F",
+                    "0x1FFD801",
+                    "0x201E9C2",
+                    "0x2020144",
+                    "0x2024156",
+                    "0x202FF75",
+                    "0x2039FD6",
+                    "0x206ABA3",
+                    "0x206B8F0",
+                    "0x206BF96",
+                    "0x206C4C4",
+                    "0x206C71B",
+                    "0x206CBA6",
+                    "0x206EF0C",
+                    "0x206F04C",
+                    "0x3A4FDB9"
+                ],
+                "resolver_rva": "0x1ED8B60"
+            },
+            {
+                "install_site_count": 30,
+                "install_sites": [
+                    "0x334EFC",
+                    "0x3E6062",
+                    "0x3EDC62",
+                    "0x548D42",
+                    "0x54A002",
+                    "0x54B832",
+                    "0x54EB02",
+                    "0x550012",
+                    "0x5512C2",
+                    "0x553532",
+                    "0x555F82",
+                    "0x557B62",
+                    "0x55B5A2",
+                    "0x55C3F2",
+                    "0x55F2D2",
+                    "0x5603A2",
+                    "0x5616D2",
+                    "0x562752",
+                    "0x564002",
+                    "0x564B62",
+                    "0x5661A2",
+                    "0x569302",
+                    "0x56AB52",
+                    "0x56B6B2",
+                    "0x56BE72",
+                    "0x56EB22",
+                    "0x5703B2",
+                    "0x571432",
+                    "0x571D52",
+                    "0x572672"
+                ],
+                "resolver_rva": "0x42C0340"
+            },
+            {
+                "install_site_count": 30,
+                "install_sites": [
+                    "0x33506C",
+                    "0x3E61D2",
+                    "0x3EDDD2",
+                    "0x548EB2",
+                    "0x54A172",
+                    "0x54B9A2",
+                    "0x54EC72",
+                    "0x550182",
+                    "0x551432",
+                    "0x5536A2",
+                    "0x5560F2",
+                    "0x557CD2",
+                    "0x55B712",
+                    "0x55C562",
+                    "0x55F442",
+                    "0x560512",
+                    "0x561842",
+                    "0x5628C2",
+                    "0x564172",
+                    "0x564CD2",
+                    "0x566312",
+                    "0x569472",
+                    "0x56ACC2",
+                    "0x56B822",
+                    "0x56BFE2",
+                    "0x56EC92",
+                    "0x570522",
+                    "0x5715A2",
+                    "0x571EC2",
+                    "0x5727E2"
+                ],
+                "resolver_rva": "0x42C0550"
+            },
+            {
+                "install_site_count": 28,
+                "install_sites": [
+                    "0xE9BCD7",
+                    "0x135720F",
+                    "0x1F41502",
+                    "0x1F415FA",
+                    "0x1F43FC4",
+                    "0x1F440D4",
+                    "0x37FEB4A",
+                    "0x37FECE2",
+                    "0x4204296",
+                    "0x42043E9",
+                    "0x4439CA6",
+                    "0x4439DF9",
+                    "0x444083A",
+                    "0x444AFB1",
+                    "0x444BA11",
+                    "0x446BADC",
+                    "0x446BCE2",
+                    "0x446BEBC",
+                    "0x446CE05",
+                    "0x453053E",
+                    "0x4532067",
+                    "0x45329BD",
+                    "0x48770F5",
+                    "0x48773CC",
+                    "0x4877552",
+                    "0x487774E",
+                    "0x487794C",
+                    "0x487B714"
+                ],
+                "resolver_rva": "0xEA0CB0"
+            },
+            {
+                "install_site_count": 26,
+                "install_sites": [
+                    "0x60AC59",
+                    "0x610529",
+                    "0x6105F9",
+                    "0x6106C9",
+                    "0x610799",
+                    "0x610869",
+                    "0x610C39",
+                    "0x610D09",
+                    "0x610DD9",
+                    "0x610EA9",
+                    "0x611279",
+                    "0x611349",
+                    "0x611419",
+                    "0x6114E9",
+                    "0x6115B9",
+                    "0x611689",
+                    "0x611759",
+                    "0x611829",
+                    "0x6119D2",
+                    "0x611B69",
+                    "0x611C39",
+                    "0x613439",
+                    "0x613849",
+                    "0x614299",
+                    "0x614369",
+                    "0x614439"
+                ],
+                "resolver_rva": "0x2F671F0"
+            },
+            {
+                "install_site_count": 17,
+                "install_sites": [
+                    "0x40D4622",
+                    "0x40E3F02",
+                    "0x40E3F62",
+                    "0x40E3FC2",
+                    "0x40E4022",
+                    "0x40E4082",
+                    "0x40E40E2",
+                    "0x40E4142",
+                    "0x40E41A2",
+                    "0x40E4202",
+                    "0x40E4262",
+                    "0x40E42C2",
+                    "0x40E4322",
+                    "0x40E4382",
+                    "0x40E43E2",
+                    "0x40E4442",
+                    "0x40E44A2"
+                ],
+                "resolver_rva": "0x40F5AF0"
+            },
+            {
+                "install_site_count": 14,
+                "install_sites": [
+                    "0x7A9472",
+                    "0xA7AE8E",
+                    "0xA7B4DE",
+                    "0xAF0968",
+                    "0xAF0FC8",
+                    "0xAF1628",
+                    "0xAF1C88",
+                    "0xB0E6CA",
+                    "0xB0E902",
+                    "0xEB9B6D",
+                    "0x129C821",
+                    "0x3633D51",
+                    "0x43BBB91",
+                    "0x43FDDD1"
+                ],
+                "resolver_rva": "0x7AA940"
+            },
+            {
+                "install_site_count": 13,
+                "install_sites": [
+                    "0x5EC186",
+                    "0x611AA2",
+                    "0x612BEB",
+                    "0x613516",
+                    "0x6135E6",
+                    "0x6136B6",
+                    "0x613786",
+                    "0x6146A7",
+                    "0x614777",
+                    "0x6153C6",
+                    "0x615716",
+                    "0x6157E6",
+                    "0x6158B6"
+                ],
+                "resolver_rva": "0x2F67190"
+            }
+        ],
+        "total_init_sites_found": 50,
+        "unique_resolver_candidates": 1556
+    },
+    "gl_capability_resolver_sig": {
+        "events": [
+            {
+                "detail": "target=0x1CD66C0",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6D23",
+                "text": "call 0x00000194AF402720"
+            },
+            {
+                "detail": "target=0x1CD6970",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6D43",
+                "text": "call 0x00000194AF4029D0"
+            },
+            {
+                "detail": "target=0x1CD7680",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6DDB",
+                "text": "call 0x00000194AF4036E0"
+            },
+            {
+                "detail": "target=0x1CD76F0",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6DE8",
+                "text": "call 0x00000194AF403750"
+            },
+            {
+                "detail": "target=0x1CD77C0",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6E02",
+                "text": "call 0x00000194AF403820"
+            },
+            {
+                "detail": "target=0x1CD76F0",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6E0F",
+                "text": "call 0x00000194AF403750"
+            },
+            {
+                "detail": "target=0x1CD57A0",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6E3E",
+                "text": "call 0x00000194AF401800"
+            },
+            {
+                "detail": "target=0x1CD7820",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6E70",
+                "text": "call 0x00000194AF403880"
+            },
+            {
+                "detail": "target=0x1CD7750",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6E87",
+                "text": "call 0x00000194AF4037B0"
+            },
+            {
+                "detail": "identity_reg = RAX",
+                "kind": "GET_TLS_POINTER",
+                "offset_hex": "0x1CD6F7D",
+                "text": "call 0x00000194AD7348A0"
+            },
+            {
+                "detail": "field=Capabilities disp=0x28 -> reg=53",
+                "kind": "LOAD_FIELD",
+                "offset_hex": "0x1CD6FA3",
+                "text": "mov rax, [rax+0x28]"
+            },
+            {
+                "detail": "target=0x1CD6E90",
+                "kind": "DIRECT_CALL",
+                "offset_hex": "0x1CD6FCD",
+                "text": "call 0x00000194AF402EF0"
+            }
+        ],
+        "fn_offset_hex": "0x1CD6CF0",
+        "pre_call_arg_setup": [],
+        "resolver_called": false,
+        "resolver_ctx_reg": 0,
+        "resolver_fn_reg": 0,
+        "resolver_loaded": false,
+        "saw_tls_call": true,
+        "verdict": "no_resolver_call -- check may be inline, not via callback"
+    },
+    "gl_property_access_real": {
+        "error_fn": {
+            "body": [
+                "0x36FFD70: push rbx",
+                "0x36FFD72: sub rsp, 0x20",
+                "0x36FFD76: cmp byte ptr [0x00000194B59BF680], 0x00",
+                "0x36FFD7D: mov rbx, rcx",
+                "0x36FFD80: jz 0x00000194B0E2BE04",
+                "0x36FFD82: call 0x00000194B0EAFAF0",
+                "0x36FFD87: mov rcx, rax",
+                "0x36FFD8A: call 0x00000194B0E2EC50",
+                "0x36FFD8F: mov edx, eax",
+                "0x36FFD91: mov rcx, rbx",
+                "0x36FFD94: call 0x00000194AFAA2200",
+                "0x36FFD99: mov eax, 0x01",
+                "0x36FFD9E: add rsp, 0x20",
+                "0x36FFDA2: pop rbx",
+                "0x36FFDA3: ret",
+                "0x36FFDA4: lea r8, [0x00000194B4AEDFB8]",
+                "0x36FFDAB: lea rdx, [0x00000194B4B19138]",
+                "0x36FFDB2: lea rcx, [0x00000194B4B16538]",
+                "0x36FFDB9: call 0x00000194B2390F60",
+                "0x36FFDBE: int3",
+                "0x36FFDBF: int3",
+                "0x36FFDC0: mov [rsp+0x10], rbx",
+                "0x36FFDC5: mov [rsp+0x08], rcx",
+                "0x36FFDCA: push rbp",
+                "0x36FFDCB: push rsi",
+                "0x36FFDCC: push rdi",
+                "0x36FFDCD: push r14",
+                "0x36FFDCF: push r15",
+                "0x36FFDD1: sub rsp, 0x30",
+                "0x36FFDD5: mov rsi, r9",
+                "0x36FFDD8: mov r14, r8",
+                "0x36FFDDB: mov ebp, edx",
+                "0x36FFDDD: mov rdi, rcx",
+                "0x36FFDE0: lea rax, [0x00000194B492C3A0]",
+                "0x36FFDE7: mov [rcx], rax",
+                "0x36FFDEA: lea rbx, [rcx+0x08]",
+                "0x36FFDEE: mov [rsp+0x70], rbx",
+                "0x36FFDF3: call 0x00000194B0B54F50",
+                "0x36FFDF8: mov [rbx+0x20], rax",
+                "0x36FFDFC: xor r15d, r15d",
+                "0x36FFDFF: mov [rbx+0x10], r15",
+                "0x36FFE03: mov [rbx], r15",
+                "0x36FFE06: mov [rbx+0x08], r15",
+                "0x36FFE0A: mov [rbx+0x18], r15",
+                "0x36FFE0E: lea rbx, [rdi+0x30]",
+                "0x36FFE12: mov [rsp+0x70], rbx",
+                "0x36FFE17: call 0x00000194B0B54F50",
+                "0x36FFE1C: mov [rbx+0x20], rax",
+                "0x36FFE20: mov [rbx+0x10], r15",
+                "0x36FFE24: mov [rbx], r15",
+                "0x36FFE27: mov [rbx+0x08], r15",
+                "0x36FFE2B: mov [rbx+0x18], r15",
+                "0x36FFE2F: lea rbx, [rdi+0x58]",
+                "0x36FFE33: mov [rsp+0x70], rbx",
+                "0x36FFE38: call 0x00000194B0B54F50",
+                "0x36FFE3D: mov [rbx+0x20], rax",
+                "0x36FFE41: mov [rbx+0x10], r15",
+                "0x36FFE45: mov [rbx], r15",
+                "0x36FFE48: mov [rbx+0x08], r15",
+                "0x36FFE4C: mov [rbx+0x18], r15",
+                "0x36FFE50: lea rbx, [rdi+0x80]",
+                "0x36FFE57: mov [rsp+0x70], rbx",
+                "0x36FFE5C: call 0x00000194B0B54F50",
+                "0x36FFE61: mov [rbx+0x20], rax",
+                "0x36FFE65: mov [rbx+0x10], r15",
+                "0x36FFE69: mov [rbx], r15",
+                "0x36FFE6C: mov [rbx+0x08], r15",
+                "0x36FFE70: mov [rbx+0x18], r15",
+                "0x36FFE74: lea rbx, [rdi+0xA8]",
+                "0x36FFE7B: mov [rsp+0x70], rbx",
+                "0x36FFE80: call 0x00000194B0B54F50",
+                "0x36FFE85: mov [rbx+0x20], rax",
+                "0x36FFE89: mov [rbx+0x10], r15",
+                "0x36FFE8D: mov [rbx], r15",
+                "0x36FFE90: mov [rbx+0x08], r15",
+                "0x36FFE94: mov [rbx+0x18], r15",
+                "0x36FFE98: lea rbx, [rdi+0xD0]",
+                "0x36FFE9F: mov [rsp+0x70], rbx",
+                "0x36FFEA4: call 0x00000194B0B54F50",
+                "0x36FFEA9: mov [rbx+0x20], rax",
+                "0x36FFEAD: mov [rbx+0x10], r15",
+                "0x36FFEB1: mov [rbx], r15",
+                "0x36FFEB4: mov [rbx+0x08], r15",
+                "0x36FFEB8: mov [rbx+0x18], r15",
+                "0x36FFEBC: mov [rdi+0xF8], r15",
+                "0x36FFEC3: mov [rdi+0x100], r15",
+                "0x36FFECA: lea rcx, [rdi+0x108]",
+                "0x36FFED1: mov [rsp+0x70], rcx",
+                "0x36FFED6: lea rax, [0x00000194ADE7ED20]",
+                "0x36FFEDD: mov [rsp+0x20], rax",
+                "0x36FFEE2: lea r9, [0x00000194ADE8F3D0]",
+                "0x36FFEE9: lea edx, [r15+0x08]",
+                "0x36FFEED: lea r8d, [r15+0x07]",
+                "0x36FFEF1: call 0x00000194B3639738",
+                "0x36FFEF6: nop",
+                "0x36FFEF7: mov [rdi+0x140], r15b",
+                "0x36FFEFE: mov [rdi+0x144], r15d",
+                "0x36FFF05: mov [rdi+0x148], r15b",
+                "0x36FFF0C: mov [rdi+0x150], r15",
+                "0x36FFF13: lea rbx, [rdi+0x158]",
+                "0x36FFF1A: mov [rsp+0x70], rbx",
+                "0x36FFF1F: call 0x00000194B0B54F50",
+                "0x36FFF24: mov [rbx+0x20], rax",
+                "0x36FFF28: mov [rbx+0x10], r15",
+                "0x36FFF2C: mov [rbx], r15",
+                "0x36FFF2F: mov [rbx+0x08], r15",
+                "0x36FFF33: mov [rbx+0x18], r15",
+                "0x36FFF37: mov [rdi+0x180], r15",
+                "0x36FFF3E: mov [rdi+0x188], r15",
+                "0x36FFF45: mov [rdi+0x190], r15",
+                "0x36FFF4C: mov [rdi+0x198], r15",
+                "0x36FFF53: mov [rdi+0x1A0], r15",
+                "0x36FFF5A: mov [rdi+0x1A8], r15",
+                "0x36FFF61: mov [rdi+0x1B0], r15",
+                "0x36FFF68: mov [rdi+0x1B8], r15",
+                "0x36FFF6F: mov [rdi+0x1C0], r15",
+                "0x36FFF76: lea rcx, [rdi+0x1C8]",
+                "0x36FFF7D: mov rdx, rsi",
+                "0x36FFF80: call 0x00000194ADF04650",
+                "0x36FFF85: nop",
+                "0x36FFF86: lea rcx, [rdi+0x1D8]",
+                "0x36FFF8D: mov [rsp+0x70], rcx",
+                "0x36FFF92: mov rdx, [r14]",
+                "0x36FFF95: mov [rcx], r15",
+                "0x36FFF98: mov [rcx+0x10], r15",
+                "0x36FFF9C: mov qword ptr [rcx+0x18], 0x0F",
+                "0x36FFFA4: mov [rcx], r15b",
+                "0x36FFFA7: test rdx, rdx",
+                "0x36FFFAA: jz 0x00000194B0E2C016",
+                "0x36FFFAC: mov r8, [r14+0x08]",
+                "0x36FFFB0: call 0x00000194ADE74B80",
+                "0x36FFFB5: nop",
+                "0x36FFFB6: mov [rdi+0x1F8], ebp",
+                "0x36FFFBC: mov [rdi+0x1FC], r15d",
+                "0x36FFFC3: mov word ptr [rdi+0x200], 0x01",
+                "0x36FFFCC: mov rax, [rsp+0x80]",
+                "0x36FFFD4: mov [rdi+0x208], rax",
+                "0x36FFFDB: mov [rdi+0x210], r15d",
+                "0x36FFFE2: mov rdx, rsi",
+                "0x36FFFE5: mov rcx, rdi",
+                "0x36FFFE8: call 0x00000194B0E2C0F0",
+                "0x36FFFED: mov rcx, rdi",
+                "0x36FFFF0: call 0x00000194B0E2C740",
+                "0x36FFFF5: nop",
+                "0x36FFFF6: mov rax, rdi",
+                "0x36FFFF9: mov rbx, [rsp+0x68]",
+                "0x36FFFFE: add rsp, 0x30",
+                "0x3700002: pop r15",
+                "0x3700004: pop r14",
+                "0x3700006: pop rdi",
+                "0x3700007: pop rsi",
+                "0x3700008: pop rbp"
+            ],
+            "calls": [
+                "0x3783A90",
+                "0x3702BF0",
+                "0x23761A0",
+                "0x4C64F00",
+                "0x3428EF0",
+                "0x3428EF0",
+                "0x3428EF0",
+                "0x3428EF0",
+                "0x3428EF0",
+                "0x3428EF0",
+                "0x5F0D6D8",
+                "0x3428EF0",
+                "0x7D85F0",
+                "0x748B20",
+                "0x3700090",
+                "0x37006E0"
+            ],
+            "fn_offset_hex": "0x36FFD70",
+            "mem_reads": [
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFDC0"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFDC5"
+                },
+                {
+                    "base_reg": 54,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFDEA"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFDEE"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFDF8"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFDFF"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFE06"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFE0A"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x30",
+                    "offset_hex": "0x36FFE0E"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFE12"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFE1C"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFE20"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFE27"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFE2B"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x58",
+                    "offset_hex": "0x36FFE2F"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFE33"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFE3D"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFE41"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFE48"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFE4C"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x80",
+                    "offset_hex": "0x36FFE50"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFE57"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFE61"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFE65"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFE6C"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFE70"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0xA8",
+                    "offset_hex": "0x36FFE74"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFE7B"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFE85"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFE89"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFE90"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFE94"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0xD0",
+                    "offset_hex": "0x36FFE98"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFE9F"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFEA9"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFEAD"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFEB4"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFEB8"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0xF8",
+                    "offset_hex": "0x36FFEBC"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x100",
+                    "offset_hex": "0x36FFEC3"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x108",
+                    "offset_hex": "0x36FFECA"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFED1"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFEDD"
+                },
+                {
+                    "base_reg": 68,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFEE9"
+                },
+                {
+                    "base_reg": 68,
+                    "disp_hex": "0x7",
+                    "offset_hex": "0x36FFEED"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x140",
+                    "offset_hex": "0x36FFEF7"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x144",
+                    "offset_hex": "0x36FFEFE"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x148",
+                    "offset_hex": "0x36FFF05"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x150",
+                    "offset_hex": "0x36FFF0C"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x158",
+                    "offset_hex": "0x36FFF13"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFF1A"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x20",
+                    "offset_hex": "0x36FFF24"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFF28"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFF2F"
+                },
+                {
+                    "base_reg": 56,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFF33"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x180",
+                    "offset_hex": "0x36FFF37"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x188",
+                    "offset_hex": "0x36FFF3E"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x190",
+                    "offset_hex": "0x36FFF45"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x198",
+                    "offset_hex": "0x36FFF4C"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1A0",
+                    "offset_hex": "0x36FFF53"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1A8",
+                    "offset_hex": "0x36FFF5A"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1B0",
+                    "offset_hex": "0x36FFF61"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1B8",
+                    "offset_hex": "0x36FFF68"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1C0",
+                    "offset_hex": "0x36FFF6F"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1C8",
+                    "offset_hex": "0x36FFF76"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1D8",
+                    "offset_hex": "0x36FFF86"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x70",
+                    "offset_hex": "0x36FFF8D"
+                },
+                {
+                    "base_reg": 54,
+                    "disp_hex": "0x10",
+                    "offset_hex": "0x36FFF98"
+                },
+                {
+                    "base_reg": 54,
+                    "disp_hex": "0x18",
+                    "offset_hex": "0x36FFF9C"
+                },
+                {
+                    "base_reg": 67,
+                    "disp_hex": "0x8",
+                    "offset_hex": "0x36FFFAC"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1F8",
+                    "offset_hex": "0x36FFFB6"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x1FC",
+                    "offset_hex": "0x36FFFBC"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x200",
+                    "offset_hex": "0x36FFFC3"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x80",
+                    "offset_hex": "0x36FFFCC"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x208",
+                    "offset_hex": "0x36FFFD4"
+                },
+                {
+                    "base_reg": 60,
+                    "disp_hex": "0x210",
+                    "offset_hex": "0x36FFFDB"
+                },
+                {
+                    "base_reg": 57,
+                    "disp_hex": "0x68",
+                    "offset_hex": "0x36FFFF9"
+                }
+            ]
+        }
+    },
+    "gl_property_descriptor": {
+        "bit_tests": [],
+        "body": [
+            "0x7D4EC0: sub rsp, 0x48",
+            "0x7D4EC4: mov rdx, [rcx+0x10]",
+            "0x7D4EC8: test rdx, rdx",
+            "0x7D4ECB: jz 0x00000194ADF00F3A",
+            "0x7D4ECD: lea rcx, [0x00000194B4A1F3A8]",
+            "0x7D4ED4: call 0x00000194B2390F60",
+            "0x7D4ED9: int3",
+            "0x7D4EDA: lea rdx, [0x00000194B4A1F428]",
+            "0x7D4EE1: lea rcx, [rsp+0x20]",
+            "0x7D4EE6: call 0x00000194ADE85850",
+            "0x7D4EEB: lea rdx, [0x00000194B5970DD0]",
+            "0x7D4EF2: lea rcx, [rsp+0x20]",
+            "0x7D4EF7: call 0x00000194B365B190",
+            "0x7D4EFC: int3",
+            "0x7D4EFD: int3",
+            "0x7D4EFE: int3",
+            "0x7D4EFF: int3",
+            "0x7D4F00: mov rax, [rcx+0x08]",
+            "0x7D4F04: xor r8d, r8d",
+            "0x7D4F07: test rdx, rdx",
+            "0x7D4F0A: lea rcx, [rdx+0x98]",
+            "0x7D4F11: cmovz rcx, r8",
+            "0x7D4F15: jmp [0x00000194B3CABC28]",
+            "0x7D4F1C: int3",
+            "0x7D4F1D: int3",
+            "0x7D4F1E: int3",
+            "0x7D4F1F: int3",
+            "0x7D4F20: push rbx",
+            "0x7D4F22: sub rsp, 0x50",
+            "0x7D4F26: mov rax, [0x00000194B597C740]",
+            "0x7D4F2D: xor rax, rsp",
+            "0x7D4F30: mov [rsp+0x40], rax",
+            "0x7D4F35: mov rbx, r8",
+            "0x7D4F38: mov rax, [rcx+0x08]",
+            "0x7D4F3C: lea rcx, [rdx+0x98]",
+            "0x7D4F43: xor r8d, r8d",
+            "0x7D4F46: test rdx, rdx",
+            "0x7D4F49: cmovz rcx, r8",
+            "0x7D4F4D: lea rdx, [rsp+0x20]",
+            "0x7D4F52: call [0x00000194B3CABC28]",
+            "0x7D4F58: mov rcx, [rbx+0x10]",
+            "0x7D4F5C: cmp qword ptr [rbx+0x18], 0x10",
+            "0x7D4F61: jb 0x00000194ADF00FC6",
+            "0x7D4F63: mov rbx, [rbx]",
+            "0x7D4F66: mov r8, [rax+0x10]",
+            "0x7D4F6A: cmp qword ptr [rax+0x18], 0x10",
+            "0x7D4F6F: jb 0x00000194ADF00FD4",
+            "0x7D4F71: mov rax, [rax]",
+            "0x7D4F74: cmp r8, rcx",
+            "0x7D4F77: jnz 0x00000194ADF00FEC",
+            "0x7D4F79: mov rdx, rbx",
+            "0x7D4F7C: mov rcx, rax",
+            "0x7D4F7F: call 0x00000194B365B2C0",
+            "0x7D4F84: test eax, eax",
+            "0x7D4F86: jnz 0x00000194ADF00FEC",
+            "0x7D4F88: mov bl, 0x01",
+            "0x7D4F8A: jmp 0x00000194ADF00FEE",
+            "0x7D4F8C: xor bl, bl",
+            "0x7D4F8E: mov rax, [rsp+0x38]",
+            "0x7D4F93: cmp rax, 0x10",
+            "0x7D4F97: jb 0x00000194ADF01023",
+            "0x7D4F99: inc rax",
+            "0x7D4F9C: mov rcx, [rsp+0x20]",
+            "0x7D4FA1: mov rdx, rcx",
+            "0x7D4FA4: cmp rax, 0x1000",
+            "0x7D4FAA: jb 0x00000194ADF0101D",
+            "0x7D4FAC: mov rcx, [rcx-0x08]",
+            "0x7D4FB0: sub rdx, rcx",
+            "0x7D4FB3: lea rax, [rdx-0x08]",
+            "0x7D4FB7: cmp rax, 0x1F",
+            "0x7D4FBB: jnbe 0x00000194ADF01039",
+            "0x7D4FBD: call 0x00000194B2372640",
+            "0x7D4FC2: nop",
+            "0x7D4FC3: movzx eax, bl",
+            "0x7D4FC6: mov rcx, [rsp+0x40]",
+            "0x7D4FCB: xor rcx, rsp",
+            "0x7D4FCE: call 0x00000194B3639340",
+            "0x7D4FD3: add rsp, 0x50",
+            "0x7D4FD7: pop rbx",
+            "0x7D4FD8: ret",
+            "0x7D4FD9: call 0x00000194B3669020",
+            "0x7D4FDE: int3",
+            "0x7D4FDF: int3",
+            "0x7D4FE0: mov [rsp+0x20], rbx",
+            "0x7D4FE5: push rbp",
+            "0x7D4FE6: push rsi",
+            "0x7D4FE7: push rdi",
+            "0x7D4FE8: sub rsp, 0x70",
+            "0x7D4FEC: mov rax, [0x00000194B597C740]",
+            "0x7D4FF3: xor rax, rsp",
+            "0x7D4FF6: mov [rsp+0x60], rax",
+            "0x7D4FFB: mov rdi, rdx",
+            "0x7D4FFE: mov rbx, rcx",
+            "0x7D5001: lea rcx, [r8+0x98]",
+            "0x7D5008: xor ebp, ebp",
+            "0x7D500A: test r8, r8",
+            "0x7D500D: cmovz rcx, rbp",
+            "0x7D5011: lea rdx, [rsp+0x40]",
+            "0x7D5016: mov rax, [rbx+0x08]",
+            "0x7D501A: call [0x00000194B3CABC28]",
+            "0x7D5020: mov rsi, rax",
+            "0x7D5023: lea rcx, [rdi+0x98]",
+            "0x7D502A: test rdi, rdi",
+            "0x7D502D: cmovz rcx, rbp",
+            "0x7D5031: lea rdx, [rsp+0x20]",
+            "0x7D5036: mov rax, [rbx+0x08]",
+            "0x7D503A: call [0x00000194B3CABC28]",
+            "0x7D5040: mov rcx, [rsi+0x10]",
+            "0x7D5044: cmp qword ptr [rsi+0x18], 0x10",
+            "0x7D5049: jb 0x00000194ADF010AE",
+            "0x7D504B: mov rsi, [rsi]",
+            "0x7D504E: mov r8, [rax+0x10]",
+            "0x7D5052: cmp qword ptr [rax+0x18], 0x10",
+            "0x7D5057: jb 0x00000194ADF010BC",
+            "0x7D5059: mov rax, [rax]",
+            "0x7D505C: cmp r8, rcx",
+            "0x7D505F: jnz 0x00000194ADF010D4",
+            "0x7D5061: mov rdx, rsi",
+            "0x7D5064: mov rcx, rax",
+            "0x7D5067: call 0x00000194B365B2C0",
+            "0x7D506C: test eax, eax",
+            "0x7D506E: jnz 0x00000194ADF010D4",
+            "0x7D5070: mov bl, 0x01",
+            "0x7D5072: jmp 0x00000194ADF010D6",
+            "0x7D5074: xor bl, bl",
+            "0x7D5076: mov rax, [rsp+0x38]",
+            "0x7D507B: cmp rax, 0x10",
+            "0x7D507F: jb 0x00000194ADF0110B",
+            "0x7D5081: inc rax",
+            "0x7D5084: mov rcx, [rsp+0x20]",
+            "0x7D5089: mov rdx, rcx",
+            "0x7D508C: cmp rax, 0x1000",
+            "0x7D5092: jb 0x00000194ADF01105",
+            "0x7D5094: mov rcx, [rcx-0x08]",
+            "0x7D5098: sub rdx, rcx",
+            "0x7D509B: lea rax, [rdx-0x08]",
+            "0x7D509F: cmp rax, 0x1F",
+            "0x7D50A3: jnbe 0x00000194ADF01179",
+            "0x7D50A5: call 0x00000194B2372640",
+            "0x7D50AA: nop",
+            "0x7D50AB: mov [rsp+0x30], rbp",
+            "0x7D50B0: mov qword ptr [rsp+0x38], 0x0F",
+            "0x7D50B9: mov byte ptr [rsp+0x20], 0x00",
+            "0x7D50BE: mov rax, [rsp+0x58]",
+            "0x7D50C3: cmp rax, 0x10",
+            "0x7D50C7: jb 0x00000194ADF01153",
+            "0x7D50C9: inc rax",
+            "0x7D50CC: mov rcx, [rsp+0x40]",
+            "0x7D50D1: mov rdx, rcx",
+            "0x7D50D4: cmp rax, 0x1000",
+            "0x7D50DA: jb 0x00000194ADF0114D",
+            "0x7D50DC: mov rcx, [rcx-0x08]",
+            "0x7D50E0: sub rdx, rcx",
+            "0x7D50E3: lea rax, [rdx-0x08]",
+            "0x7D50E7: cmp rax, 0x1F",
+            "0x7D50EB: jnbe 0x00000194ADF01173",
+            "0x7D50ED: call 0x00000194B2372640",
+            "0x7D50F2: nop",
+            "0x7D50F3: movzx eax, bl",
+            "0x7D50F6: mov rcx, [rsp+0x60]",
+            "0x7D50FB: xor rcx, rsp",
+            "0x7D50FE: call 0x00000194B3639340",
+            "0x7D5103: mov rbx, [rsp+0xA8]",
+            "0x7D510B: add rsp, 0x70",
+            "0x7D510F: pop rdi",
+            "0x7D5110: pop rsi",
+            "0x7D5111: pop rbp",
+            "0x7D5112: ret",
+            "0x7D5113: call 0x00000194B3669020",
+            "0x7D5118: nop",
+            "0x7D5119: call 0x00000194B3669020",
+            "0x7D511E: nop",
+            "0x7D511F: int3",
+            "0x7D5120: push rbx",
+            "0x7D5122: sub rsp, 0x20",
+            "0x7D5126: mov rax, [rdx+0x08]",
+            "0x7D512A: mov rbx, rcx",
+            "0x7D512D: test rax, rax",
+            "0x7D5130: jz 0x00000194ADF01196",
+            "0x7D5132: lock inc [rax+0x08]",
+            "0x7D5136: mov rax, [rdx]",
+            "0x7D5139: mov r8, [rdx+0x08]",
+            "0x7D513D: mov [rcx], rax",
+            "0x7D5140: mov rcx, [rcx+0x08]",
+            "0x7D5144: mov [rbx+0x08], r8",
+            "0x7D5148: test rcx, rcx",
+            "0x7D514B: jz 0x00000194ADF011B2",
+            "0x7D514D: call 0x00000194ADE58BC0",
+            "0x7D5152: mov rax, rbx",
+            "0x7D5155: add rsp, 0x20",
+            "0x7D5159: pop rbx"
+        ],
+        "fn_offset_hex": "0x7D4EC0",
+        "mem_reads": [
+            {
+                "base_reg": 54,
+                "disp_hex": "0x10",
+                "offset_hex": "0x7D4EC4"
+            },
+            {
+                "base_reg": 54,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D4F00"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x40",
+                "offset_hex": "0x7D4F30"
+            },
+            {
+                "base_reg": 54,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D4F38"
+            },
+            {
+                "base_reg": 56,
+                "disp_hex": "0x10",
+                "offset_hex": "0x7D4F58"
+            },
+            {
+                "base_reg": 53,
+                "disp_hex": "0x10",
+                "offset_hex": "0x7D4F66"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x38",
+                "offset_hex": "0x7D4F8E"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x20",
+                "offset_hex": "0x7D4F9C"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x40",
+                "offset_hex": "0x7D4FC6"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x20",
+                "offset_hex": "0x7D4FE0"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x60",
+                "offset_hex": "0x7D4FF6"
+            },
+            {
+                "base_reg": 56,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5016"
+            },
+            {
+                "base_reg": 56,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5036"
+            },
+            {
+                "base_reg": 59,
+                "disp_hex": "0x10",
+                "offset_hex": "0x7D5040"
+            },
+            {
+                "base_reg": 53,
+                "disp_hex": "0x10",
+                "offset_hex": "0x7D504E"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x38",
+                "offset_hex": "0x7D5076"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x20",
+                "offset_hex": "0x7D5084"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x30",
+                "offset_hex": "0x7D50AB"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x38",
+                "offset_hex": "0x7D50B0"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x20",
+                "offset_hex": "0x7D50B9"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x58",
+                "offset_hex": "0x7D50BE"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x40",
+                "offset_hex": "0x7D50CC"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0x60",
+                "offset_hex": "0x7D50F6"
+            },
+            {
+                "base_reg": 57,
+                "disp_hex": "0xA8",
+                "offset_hex": "0x7D5103"
+            },
+            {
+                "base_reg": 55,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5126"
+            },
+            {
+                "base_reg": 55,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5139"
+            },
+            {
+                "base_reg": 54,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5140"
+            },
+            {
+                "base_reg": 56,
+                "disp_hex": "0x8",
+                "offset_hex": "0x7D5144"
+            }
+        ]
+    },
+    "gl_require_arg_check": {
+        "caller_fns": [
+            {
+                "body": [
+                    "0x35F57B0: push rbp",
+                    "0x35F57B2: push rbx",
+                    "0x35F57B3: push rsi",
+                    "0x35F57B4: push rdi",
+                    "0x35F57B5: push r12",
+                    "0x35F57B7: push r13",
+                    "0x35F57B9: push r14",
+                    "0x35F57BB: push r15",
+                    "0x35F57BD: lea rbp, [rsp-0x2F8]",
+                    "0x35F57C5: sub rsp, 0x3F8",
+                    "0x35F57CC: mov rax, [0x00000194B597C740]",
+                    "0x35F57D3: xor rax, rsp",
+                    "0x35F57D6: mov [rbp+0x2E0], rax",
+                    "0x35F57DD: mov r10, r9",
+                    "0x35F57E0: mov [rbp-0x60], r9",
+                    "0x35F57E4: mov r15, r8",
+                    "0x35F57E7: mov [rsp+0x60], r8",
+                    "0x35F57EC: mov r14, rdx",
+                    "0x35F57EF: mov [rbp-0x30], rdx",
+                    "0x35F57F3: mov [rbp-0x40], rcx",
+                    "0x35F57F7: mov [rbp+0x150], rdx",
+                    "0x35F57FE: mov [rbp+0x158], r8",
+                    "0x35F5805: mov rsi, [rbp+0x360]",
+                    "0x35F580C: mov [rbp-0x78], rsi",
+                    "0x35F5810: mov [rbp+0x160], rsi",
+                    "0x35F5817: mov r12, [rbp+0x368]",
+                    "0x35F581E: mov [rsp+0x78], r12",
+                    "0x35F5823: mov [rbp+0x258], r12",
+                    "0x35F582A: mov rax, [rsi]",
+                    "0x35F582D: xor edi, edi",
+                    "0x35F582F: lea r13d, [rdi-0x01]",
+                    "0x35F5833: cmp [rax], dil",
+                    "0x35F5836: jnz 0x00000194B0D219DA",
+                    "0x35F583C: mov eax, [r9+0x1608]",
+                    "0x35F5843: nop",
+                    "0x35F5844: cmp eax, 0x03",
+                    "0x35F5847: jnl 0x00000194B0D23225",
+                    "0x35F584D: lea rcx, [r9+0x4C0]",
+                    "0x35F5854: mov eax, [rcx]",
+                    "0x35F5856: sub eax, ecx",
+                    "0x35F5858: mov [rbp+0x250], eax",
+                    "0x35F585E: mov eax, [rcx+0x04]",
+                    "0x35F5861: sub eax, ecx",
+                    "0x35F5863: mov [rbp+0x254], eax",
+                    "0x35F5869: mov [rbp+0x178], dil",
+                    "0x35F5870: xorps xmm0, xmm0",
+                    "0x35F5873: movdqu [rbp+0x50], xmm0",
+                    "0x35F5878: mov rax, [r8+0x08]",
+                    "0x35F587C: test rax, rax",
+                    "0x35F587F: jz 0x00000194B0D218E5",
+                    "0x35F5881: lock inc [rax+0x08]",
+                    "0x35F5885: mov rax, [r8]",
+                    "0x35F5888: mov [rbp+0x50], rax",
+                    "0x35F588C: mov rax, [r8+0x08]",
+                    "0x35F5890: mov [rbp+0x58], rax",
+                    "0x35F5894: mov qword ptr [rbp+0xD8], 0x02",
+                    "0x35F589F: movdqu [rbp+0xE0], xmm0",
+                    "0x35F58A7: movaps xmm0, [rbp+0x170]",
+                    "0x35F58AE: movdqa [rbp+0x180], xmm0",
+                    "0x35F58B6: lea rax, [rbp+0x180]",
+                    "0x35F58BD: mov [rsp+0x28], rax",
+                    "0x35F58C2: lea rax, [rbp+0x50]",
+                    "0x35F58C6: mov [rsp+0x20], rax",
+                    "0x35F58CB: lea r9, [rbp+0xD8]",
+                    "0x35F58D2: mov r8, [rbp+0x250]",
+                    "0x35F58D9: lea rdx, [rbp+0x60]",
+                    "0x35F58DD: mov rcx, r10",
+                    "0x35F58E0: call 0x00000194AF612F80",
+                    "0x35F58E5: nop",
+                    "0x35F58E6: mov rcx, [rbp+0x58]",
+                    "0x35F58EA: test rcx, rcx",
+                    "0x35F58ED: jz 0x00000194B0D21954",
+                    "0x35F58EF: call 0x00000194ADE58BC0",
+                    "0x35F58F4: mov rcx, [rsi]",
+                    "0x35F58F7: add rcx, 0x08",
+                    "0x35F58FB: lea rdx, [rbp+0x60]",
+                    "0x35F58FF: call 0x00000194AF5D2060",
+                    "0x35F5904: mov rax, [rsi]",
+                    "0x35F5907: mov byte ptr [rax], 0x01",
+                    "0x35F590A: lea rax, [0x00000194B4779830]",
+                    "0x35F5911: mov [rbp+0x60], rax",
+                    "0x35F5915: lea rcx, [rbp+0x60]",
+                    "0x35F5919: call 0x00000194AF5D19A0",
+                    "0x35F591E: test rax, rax",
+                    "0x35F5921: jz 0x00000194B0D219B6",
+                    "0x35F5923: mov rcx, rax",
+                    "0x35F5926: call 0x00000194AF5D18F0",
+                    "0x35F592B: mov [rbp+0x70], rdi",
+                    "0x35F592F: mov rcx, [rbp+0x78]",
+                    "0x35F5933: mov [rbp+0x78], rdi",
+                    "0x35F5937: test rcx, rcx",
+                    "0x35F593A: jz 0x00000194B0D219DA",
+                    "0x35F593C: mov eax, r13d",
+                    "0x35F593F: lock xadd [rcx+0x0C], eax",
+                    "0x35F5944: cmp eax, 0x01",
+                    "0x35F5947: jnz 0x00000194B0D219B6",
+                    "0x35F5949: mov rax, [rcx]",
+                    "0x35F594C: mov rax, [rax+0x08]",
+                    "0x35F5950: call [0x00000194B3CABC28]",
+                    "0x35F5956: mov rcx, [rbp+0x78]",
+                    "0x35F595A: test rcx, rcx",
+                    "0x35F595D: jz 0x00000194B0D219DA",
+                    "0x35F595F: mov eax, r13d",
+                    "0x35F5962: lock xadd [rcx+0x0C], eax",
+                    "0x35F5967: cmp eax, 0x01",
+                    "0x35F596A: jnz 0x00000194B0D219DA",
+                    "0x35F596C: mov rax, [rcx]",
+                    "0x35F596F: mov rax, [rax+0x08]",
+                    "0x35F5973: call [0x00000194B3CABC28]",
+                    "0x35F5979: nop",
+                    "0x35F597A: mov rcx, [rsi]",
+                    "0x35F597D: add rcx, 0x08",
+                    "0x35F5981: lea rdx, [rbp+0xF0]",
+                    "0x35F5988: call 0x00000194AE393A60",
+                    "0x35F598D: mov r9, [rax]",
+                    "0x35F5990: mov [rsp+0x50], r9",
+                    "0x35F5995: mov [rbp+0x40], r9",
+                    "0x35F5999: mov rdx, [rax+0x08]",
+                    "0x35F599D: mov [rbp+0x48], rdx",
+                    "0x35F59A1: mov [rax], rdi",
+                    "0x35F59A4: mov [rax+0x08], rdi",
+                    "0x35F59A8: test r9, r9",
+                    "0x35F59AB: jz 0x00000194B0D231A7",
+                    "0x35F59B1: mov rbx, [r9+0x28]",
+                    "0x35F59B5: test rbx, rbx",
+                    "0x35F59B8: jz 0x00000194B0D231A7",
+                    "0x35F59BE: mov r8, [rsi]",
+                    "0x35F59C1: mov ecx, [r8+0x28]",
+                    "0x35F59C5: test ecx, ecx",
+                    "0x35F59C7: jz 0x00000194B0D21BB7",
+                    "0x35F59CD: sub ecx, 0x01",
+                    "0x35F59D0: jz 0x00000194B0D21B4C",
+                    "0x35F59D6: sub ecx, 0x01",
+                    "0x35F59D9: jz 0x00000194B0D21ACD",
+                    "0x35F59DF: cmp ecx, 0x01",
+                    "0x35F59E2: jnz 0x00000194B0D2319C",
+                    "0x35F59E8: movzx edx, byte ptr [r12+0x50]",
+                    "0x35F59EE: mov rcx, r14",
+                    "0x35F59F1: call 0x00000194B0D1E970",
+                    "0x35F59F6: mov rbx, [r14]",
+                    "0x35F59F9: mov rdx, [rsi]",
+                    "0x35F59FC: add rdx, 0x30",
+                    "0x35F5A00: lea rcx, [rbp]",
+                    "0x35F5A04: call 0x00000194ADE75090",
+                    "0x35F5A09: mov rdx, rax",
+                    "0x35F5A0C: lea rcx, [rbx+0x338]",
+                    "0x35F5A13: call 0x00000194AE2BFB00",
+                    "0x35F5A18: mov rcx, [r14]",
+                    "0x35F5A1B: add rcx, 0x338",
+                    "0x35F5A22: xor edx, edx",
+                    "0x35F5A24: call 0x00000194AE2BFE10",
+                    "0x35F5A29: mov [rbp-0x20], rdi",
+                    "0x35F5A2D: mov [rbp-0x10], rdi",
+                    "0x35F5A31: mov qword ptr [rbp-0x08], 0x0F",
+                    "0x35F5A39: mov r8d, 0x11",
+                    "0x35F5A3F: lea rdx, [0x00000194B4C2AE20]",
+                    "0x35F5A46: lea rcx, [rbp-0x20]",
+                    "0x35F5A4A: call 0x00000194ADE74B80",
+                    "0x35F5A4F: mov rdx, r14",
+                    "0x35F5A52: lea rcx, [rsp+0x60]",
+                    "0x35F5A57: call 0x00000194ADE73400",
+                    "0x35F5A5C: lea rdx, [rbp-0x20]",
+                    "0x35F5A60: mov rcx, rax",
+                    "0x35F5A63: call 0x00000194B0D1A300",
+                    "0x35F5A68: jmp 0x00000194B0D2319C",
+                    "0x35F5A6D: xorps xmm0, xmm0",
+                    "0x35F5A70: movdqu [rbp-0x78], xmm0",
+                    "0x35F5A75: test rdx, rdx",
+                    "0x35F5A78: jz 0x00000194B0D21ADE",
+                    "0x35F5A7A: lock inc [rdx+0x08]",
+                    "0x35F5A7E: mov [rbp-0x78], r9",
+                    "0x35F5A82: mov [rbp-0x70], rdx",
+                    "0x35F5A86: mov rdx, r12",
+                    "0x35F5A89: lea rcx, [rbp+0x1E8]",
+                    "0x35F5A90: call 0x00000194B0D1F3A0",
+                    "0x35F5A95: mov r11, rax",
+                    "0x35F5A98: mov rdx, rsi",
+                    "0x35F5A9B: lea rcx, [rsp+0x60]",
+                    "0x35F5AA0: call 0x00000194ADE73400",
+                    "0x35F5AA5: mov r10, rax",
+                    "0x35F5AA8: mov rdx, r15",
+                    "0x35F5AAB: lea rcx, [rsp+0x78]"
+                ],
+                "fn_offset_hex": "0x35F57B0",
+                "ghidra_dump": {
+                    "file": "C:\\Users\\dasil\\Downloads\\GLExternal-main\\Build\\ghidra_caller_fn_0.bin",
+                    "ghidra_load_base_hex": "0x35F53B0",
+                    "ok": true,
+                    "point_of_interest_offset_in_file_hex": "0x400",
+                    "point_of_interest_rva_hex": "0x35F57B0",
+                    "size": 8192
+                }
+            }
+        ],
+        "error_fn_body": [
+            "0x206C4A0: push rbx",
+            "0x206C4A2: sub rsp, 0x40",
+            "0x206C4A6: mov rbx, rcx",
+            "0x206C4A9: mov edx, 0x01",
+            "0x206C4AE: mov rcx, [0x00000194B5D48548]",
+            "0x206C4B5: call 0x00000194AD7348A0",
+            "0x206C4BA: lea rcx, [0x00000194AF604BC0]",
+            "0x206C4C1: movups xmm0, [rax]",
+            "0x206C4C4: mov [rax+0x30], rcx",
+            "0x206C4C8: mov [rax+0x18], rbx",
+            "0x206C4CC: mov rdx, [rbx+0x60]",
+            "0x206C4D0: mov rax, rdx",
+            "0x206C4D3: sub rax, [rbx+0x58]",
+            "0x206C4D7: sar rax, 0x04",
+            "0x206C4DB: movups [rsp+0x20], xmm0",
+            "0x206C4E0: test eax, eax",
+            "0x206C4E2: jle 0x00000194AF7985B7",
+            "0x206C4E4: add rdx, 0xFFFFFFFFFFFFFFF0",
+            "0x206C4E8: cmp dword ptr [rdx+0x0C], 0x05",
+            "0x206C4EC: jz 0x00000194AF798599",
+            "0x206C4EE: movzx eax, byte ptr [rbx]",
+            "0x206C4F1: test al, 0x04",
+            "0x206C4F3: jz 0x00000194AF798569",
+            "0x206C4F5: mov rcx, [rbx+0x48]",
+            "0x206C4F9: and al, 0xFB",
+            "0x206C4FB: mov [rbx], al",
+            "0x206C4FD: mov rax, [rcx+0x30]",
+            "0x206C501: mov [rbx+0x08], rax",
+            "0x206C505: mov [rcx+0x30], rbx",
+            "0x206C509: mov rcx, rbx",
+            "0x206C50C: call 0x00000194AFB336A0",
+            "0x206C511: test eax, eax",
+            "0x206C513: jnz 0x00000194AF79857A",
+            "0x206C515: xor r8d, r8d",
+            "0x206C518: jmp 0x00000194AF7985A0",
+            "0x206C51A: mov rcx, [rbx+0x48]",
+            "0x206C51E: mov rax, [rcx]",
+            "0x206C521: cmp [rcx+0x08], rax",
+            "0x206C525: jb 0x00000194AF798591",
+            "0x206C527: mov dl, 0x01",
+            "0x206C529: mov rcx, rbx",
+            "0x206C52C: call 0x00000194AFAC1B10",
+            "0x206C531: mov rdx, [rbx+0x60]",
+            "0x206C535: sub rdx, 0x10",
+            "0x206C539: mov r8, [rdx]",
+            "0x206C53C: add r8, 0x18",
+            "0x206C540: mov ebx, [rsp+0x20]",
+            "0x206C544: lea rdx, [0x00000194B4B26620]",
+            "0x206C54B: mov r9d, ebx",
+            "0x206C54E: xor ecx, ecx",
+            "0x206C550: call 0x00000194AF3C42A0",
+            "0x206C555: jmp 0x00000194AF7985CC",
+            "0x206C557: mov ebx, [rsp+0x20]",
+            "0x206C55B: lea rdx, [0x00000194B4B26628]",
+            "0x206C562: mov r8d, ebx",
+            "0x206C565: xor ecx, ecx",
+            "0x206C567: call 0x00000194AF3C42A0",
+            "0x206C56C: cmp ebx, 0x05",
+            "0x206C56F: jnz 0x00000194AF7985E9",
+            "0x206C571: mov r8, [rsp+0x28]",
+            "0x206C576: test r8, r8",
+            "0x206C579: jz 0x00000194AF7985E9",
+            "0x206C57B: lea rdx, [0x00000194B4B26640]",
+            "0x206C582: xor ecx, ecx",
+            "0x206C584: call 0x00000194AF3C42A0",
+            "0x206C589: xor eax, eax",
+            "0x206C58B: add rsp, 0x40",
+            "0x206C58F: pop rbx",
+            "0x206C590: ret"
+        ],
+        "error_fn_ghidra_dump": {
+            "file": "C:\\Users\\dasil\\Downloads\\GLExternal-main\\Build\\ghidra_error_fn.bin",
+            "ghidra_load_base_hex": "0x206C0A0",
+            "ok": true,
+            "point_of_interest_offset_in_file_hex": "0x400",
+            "point_of_interest_rva_hex": "0x206C4A0",
+            "size": 8192
+        },
+        "error_fn_offset_hex": "0x206C4A0"
+    },
+    "gl_require_check": {
+        "caller_fn_0": {
+            "calls": [
+                "0x203B360",
+                "0x1EA5C40",
+                "0x203A8D0",
+                "0x1EA5940",
+                "0x1EA5890",
+                "0x7A9020",
+                "0x2DE9B40",
+                "0x859290",
+                "0x46723C0",
+                "0x10B8E00",
+                "0x7E7610",
+                "0x8840",
+                "0x2030480",
+                "0x203A720",
+                "0x20979F0",
+                "0x4C46EA0"
+            ],
+            "fn_offset_hex": "0x201FF10",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201FF13"
+                },
+                {
+                    "disp_hex": "0xD8",
+                    "insn_offset_hex": "0x201FF42"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x201FF4C"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201FF59"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201FF62"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x201FF66"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201FFAE"
+                },
+                {
+                    "disp_hex": "0xA3",
+                    "insn_offset_hex": "0x201FFB7"
+                },
+                {
+                    "disp_hex": "0x1A",
+                    "insn_offset_hex": "0x201FFC4"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201FFC8"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020052"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020077"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020087"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020090"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x2020094"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x202009D"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x20200A6"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20200C1"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x20200CA"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x20200D1"
+                },
+                {
+                    "disp_hex": "0x1C2",
+                    "insn_offset_hex": "0x20200DA"
+                },
+                {
+                    "disp_hex": "0x390",
+                    "insn_offset_hex": "0x2020104"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x202010B"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x2020144"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020148"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x202014C"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x2020168"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020172"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x202017B"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020191"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x20201AB"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x20201B4"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x20201B8"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x20201BC"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x20201C0"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x20201C9"
+                },
+                {
+                    "disp_hex": "0xC",
+                    "insn_offset_hex": "0x20201CD"
+                },
+                {
+                    "disp_hex": "0x3",
+                    "insn_offset_hex": "0x20201D6"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20201E2"
+                },
+                {
+                    "disp_hex": "0x78",
+                    "insn_offset_hex": "0x2020201"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x202020E"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x202021D"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x2020245"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x2020249"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x202024D"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2020253"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2020257"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020272"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x202027E"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x2020282"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020286"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x2020293"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x2020297"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x202029C"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x20202F4"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x20202F9"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x2020301"
+                }
+            ]
+        },
+        "caller_fn_1": {
+            "calls": [
+                "0x4C5B750",
+                "0x5F2F260",
+                "0x46723C0",
+                "0x180A560",
+                "0x1CE10D0",
+                "0xF23500",
+                "0x4C465E0",
+                "0x201E270",
+                "0x5F0D2E0",
+                "0x2020DA0"
+            ],
+            "fn_offset_hex": "0x20206C0",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20206C0"
+                },
+                {
+                    "disp_hex": "0xB0",
+                    "insn_offset_hex": "0x20206E9"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x20206FE"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020707"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x202070B"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x202070F"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x2020740"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x202074B"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x202075D"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x202076A"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2020785"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x20207A6"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x20207B5"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20207B9"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x20207BD"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x20207DD"
+                },
+                {
+                    "disp_hex": "0x0",
+                    "insn_offset_hex": "0x20207E2"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x20207E6"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2020809"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x2020822"
+                },
+                {
+                    "disp_hex": "0x110",
+                    "insn_offset_hex": "0x202085A"
+                },
+                {
+                    "disp_hex": "0xA8",
+                    "insn_offset_hex": "0x202086D"
+                },
+                {
+                    "disp_hex": "0xA0",
+                    "insn_offset_hex": "0x2020874"
+                },
+                {
+                    "disp_hex": "0x98",
+                    "insn_offset_hex": "0x2020895"
+                },
+                {
+                    "disp_hex": "0x9C",
+                    "insn_offset_hex": "0x202089B"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x20208A9"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x20208AD"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20208CF"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x20208D8"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x20208DF"
+                },
+                {
+                    "disp_hex": "0x1C2",
+                    "insn_offset_hex": "0x20208E8"
+                },
+                {
+                    "disp_hex": "0xA8",
+                    "insn_offset_hex": "0x20208FD"
+                },
+                {
+                    "disp_hex": "0x90",
+                    "insn_offset_hex": "0x202090D"
+                },
+                {
+                    "disp_hex": "0xA0",
+                    "insn_offset_hex": "0x202093A"
+                },
+                {
+                    "disp_hex": "0xA8",
+                    "insn_offset_hex": "0x2020941"
+                },
+                {
+                    "disp_hex": "0x90",
+                    "insn_offset_hex": "0x2020948"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2020960"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020964"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020971"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020994"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020998"
+                },
+                {
+                    "disp_hex": "0xB0",
+                    "insn_offset_hex": "0x20209B4"
+                },
+                {
+                    "disp_hex": "0x210",
+                    "insn_offset_hex": "0x20209C3"
+                },
+                {
+                    "disp_hex": "0xA8",
+                    "insn_offset_hex": "0x2020A0A"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020A27"
+                },
+                {
+                    "disp_hex": "0xA3",
+                    "insn_offset_hex": "0x2020A30"
+                },
+                {
+                    "disp_hex": "0x1A",
+                    "insn_offset_hex": "0x2020A3D"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020A41"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020A6C"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2020A75"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2020A79"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2020A7D"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x2020A81"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2020A8A"
+                },
+                {
+                    "disp_hex": "0xC",
+                    "insn_offset_hex": "0x2020A8E"
+                },
+                {
+                    "disp_hex": "0x3",
+                    "insn_offset_hex": "0x2020A97"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2020AA3"
+                }
+            ]
+        },
+        "caller_fn_2": {
+            "calls": [
+                "0x2022070",
+                "0x20206C0",
+                "0x72CB60",
+                "0x74AAD0",
+                "0x5F0D2E0",
+                "0x2021CF0",
+                "0xF23500",
+                "0x72CB60",
+                "0x5F2F260",
+                "0x201E270",
+                "0x72CB60",
+                "0x72CB60",
+                "0x72CB60",
+                "0x74AAD0",
+                "0x72CB60",
+                "0x1CD6F50",
+                "0x5F2F260"
+            ],
+            "fn_offset_hex": "0x2022850",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2022850"
+                },
+                {
+                    "disp_hex": "0x240",
+                    "insn_offset_hex": "0x2022879"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x2022883"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x202288B"
+                },
+                {
+                    "disp_hex": "0xF8",
+                    "insn_offset_hex": "0x2022890"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x202289A"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x20228AC"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20228B4"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x20228C0"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x20228C4"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x2022926"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x202292B"
+                },
+                {
+                    "disp_hex": "0x240",
+                    "insn_offset_hex": "0x2022958"
+                },
+                {
+                    "disp_hex": "0x3A0",
+                    "insn_offset_hex": "0x2022967"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2022999"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20229A2"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x20229A6"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x20229C6"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x20229E0"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x20229E5"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x20229F3"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x20229FC"
+                },
+                {
+                    "disp_hex": "0x1C0",
+                    "insn_offset_hex": "0x2022A03"
+                },
+                {
+                    "disp_hex": "0x1C2",
+                    "insn_offset_hex": "0x2022A0C"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2022A13"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2022A25"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x2022A2A"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x2022A2F"
+                },
+                {
+                    "disp_hex": "0xB8",
+                    "insn_offset_hex": "0x2022A4E"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2022A8A"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2022A8E"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2022A92"
+                },
+                {
+                    "disp_hex": "0xA8",
+                    "insn_offset_hex": "0x2022AB9"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2022AD2"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x2022ADB"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2022AE0"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2022B4A"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2022B64"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x2022B6A"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x2022B7A"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x2022BC4"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x2022BEF"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x2022BF4"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x2022C07"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x2022C23"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x2022C27"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x2022C2B"
+                }
+            ]
+        },
+        "disp_0x1C0_call_trace": [
+            {
+                "fn_offset_hex": "0x201FF10",
+                "helper_fn_body": [
+                    "0x2DE9B40: mov [rsp+0x08], rbx",
+                    "0x2DE9B45: push rdi",
+                    "0x2DE9B46: sub rsp, 0x20",
+                    "0x2DE9B4A: mov rax, [0x00000194B6577D58]",
+                    "0x2DE9B51: test rax, rax",
+                    "0x2DE9B54: jnz 0x00000194B0515C99",
+                    "0x2DE9B5A: mov edi, 0x28",
+                    "0x2DE9B5F: mov rax, gs:[0x0000000000000058]",
+                    "0x2DE9B68: mov rcx, [rax]",
+                    "0x2DE9B6B: lea rbx, [0x00000194B6635C80]",
+                    "0x2DE9B72: mov eax, [rdi+rcx*1]",
+                    "0x2DE9B75: cmp [0x00000194B6635C70], eax",
+                    "0x2DE9B7B: jle 0x00000194B0515C8F",
+                    "0x2DE9B81: lea rcx, [0x00000194B6635C70]",
+                    "0x2DE9B88: call 0x00000194AD72D340",
+                    "0x2DE9B8D: cmp dword ptr [0x00000194B6635C70], 0xFFFFFFFF",
+                    "0x2DE9B94: jnz 0x00000194B0515C8F",
+                    "0x2DE9B9A: call 0x00000194B0511050",
+                    "0x2DE9B9F: mov r8, rax",
+                    "0x2DE9BA2: lea rdx, [0x00000194B4083310]",
+                    "0x2DE9BA9: mov rcx, rbx",
+                    "0x2DE9BAC: call 0x00000194AF3FDF80",
+                    "0x2DE9BB1: lea rax, [0x00000194B48BF890]",
+                    "0x2DE9BB8: mov [0x00000194B6635C80], rax",
+                    "0x2DE9BBF: mov rax, gs:[0x0000000000000058]",
+                    "0x2DE9BC8: mov rcx, [rax]",
+                    "0x2DE9BCB: mov eax, [rdi+rcx*1]",
+                    "0x2DE9BCE: cmp [0x00000194B6635EC0], eax",
+                    "0x2DE9BD4: jle 0x00000194B0515C76",
+                    "0x2DE9BD6: lea rcx, [0x00000194B6635EC0]",
+                    "0x2DE9BDD: call 0x00000194AD72D340",
+                    "0x2DE9BE2: cmp dword ptr [0x00000194B6635EC0], 0xFFFFFFFF",
+                    "0x2DE9BE9: jnz 0x00000194B0515C76",
+                    "0x2DE9BEB: lea rax, [0x00000194B48EAA80]",
+                    "0x2DE9BF2: mov [0x00000194B6635EC8], rax",
+                    "0x2DE9BF9: lea rdx, [0x00000194B6635EC8]",
+                    "0x2DE9C00: mov rcx, rbx",
+                    "0x2DE9C03: call 0x00000194AF405530",
+                    "0x2DE9C08: nop",
+                    "0x2DE9C09: lea rcx, [0x00000194B6635EC0]",
+                    "0x2DE9C10: call 0x00000194AD72D410",
+                    "0x2DE9C15: nop",
+                    "0x2DE9C16: lea rcx, [0x00000194B3C5C8F0]",
+                    "0x2DE9C1D: call 0x00000194B3639720",
+                    "0x2DE9C22: nop",
+                    "0x2DE9C23: lea rcx, [0x00000194B6635C70]",
+                    "0x2DE9C2A: call 0x00000194AD72D410",
+                    "0x2DE9C2F: mov [0x00000194B6577D58], rbx",
+                    "0x2DE9C36: mov rax, rbx",
+                    "0x2DE9C39: mov rbx, [rsp+0x30]",
+                    "0x2DE9C3E: add rsp, 0x20",
+                    "0x2DE9C42: pop rdi",
+                    "0x2DE9C43: ret"
+                ],
+                "helper_fn_offset_hex": "0x2DE9B40",
+                "trace": [
+                    "0x202008D: mov rax, r12",
+                    "0x2020090: mov rax, [rax+0x18]",
+                    "0x2020094: mov rcx, [rax+0x28]",
+                    "0x2020098: test rcx, rcx",
+                    "0x202009B: jz 0x00000194AF74C159",
+                    "0x202009D: mov r14, [rcx+0x60]",
+                    "0x20200A1: test r14, r14",
+                    "0x20200A4: jz 0x00000194AF74C119",
+                    "0x20200A6: mov rcx, [r14+0x60]",
+                    "0x20200AA: test rcx, rcx",
+                    "0x20200AD: jz 0x00000194AF74C11C",
+                    "0x20200AF: call 0x00000194ADED5080",
+                    "0x20200B4: mov r14, rax",
+                    "0x20200B7: jmp 0x00000194AF74C11C",
+                    "0x20200B9: mov r14, rcx",
+                    "0x20200BC: test r14, r14",
+                    "0x20200BF: jz 0x00000194AF74C159",
+                    "0x20200C1: mov rbx, [r14+0x18]",
+                    "0x20200C5: call 0x00000194B0515BA0",
+                    "0x20200CA: movzx edx, word ptr [rbx+0x1C0]",
+                    "0x20200D1: movzx ecx, word ptr [rax+0x1C0]",
+                    "0x20200D8: sub edx, ecx",
+                    "0x20200DA: movzx eax, word ptr [rax+0x1C2]",
+                    "0x20200E1: mov rcx, r12",
+                    "0x20200E4: cmp edx, eax",
+                    "0x20200E6: cmovbe rcx, r14",
+                    "0x20200EA: test rcx, rcx",
+                    "0x20200ED: jz 0x00000194AF74C159",
+                    "0x20200EF: call 0x00000194ADF852F0",
+                    "0x20200F4: mov r15, [rax]",
+                    "0x20200F7: jmp 0x00000194AF74C15C",
+                    "0x20200F9: mov r15, r12",
+                    "0x20200FC: mov rcx, r15",
+                    "0x20200FF: call 0x00000194B1D9E420",
+                    "0x2020104: mov r8, [rax+0x390]",
+                    "0x202010B: mov rdx, [rsp+0x50]",
+                    "0x2020110: lea rcx, [rbp+0x70]",
+                    "0x2020114: call 0x00000194AE7E4E60",
+                    "0x2020119: mov rdx, rax",
+                    "0x202011C: lea rcx, [rbp+0xB0]",
+                    "0x2020123: call 0x00000194ADF13670",
+                    "0x2020128: nop",
+                    "0x2020129: mov edx, 0x01",
+                    "0x202012E: mov rcx, [0x00000194B5D48548]",
+                    "0x2020135: call 0x00000194AD7348A0",
+                    "0x202013A: mov r14, rax",
+                    "0x202013D: lea rax, [0x00000194AF604BC0]",
+                    "0x2020144: mov [r14+0x30], rax",
+                    "0x2020148: mov [r14+0x18], rdi",
+                    "0x202014C: mov r9, [rsp+0x50]",
+                    "0x2020151: mov r8, rdi",
+                    "0x2020154: call 0x00000194AF75C4E0",
+                    "0x2020159: lea rcx, [rbp+0x40]",
+                    "0x202015D: call 0x00000194AF766780",
+                    "0x2020162: mov rbx, [rax]",
+                    "0x2020165: mov [rax], r12",
+                    "0x2020168: mov [rsp+0x58], rbx",
+                    "0x202016D: test rbx, rbx",
+                    "0x2020170: jz 0x00000194AF74C1D8",
+                    "0x2020172: mov rcx, [rbx+0x18]"
+                ]
+            },
+            {
+                "fn_offset_hex": "0x20206C0",
+                "helper_fn_body": [
+                    "0xF23500: push rbx",
+                    "0xF23502: sub rsp, 0x20",
+                    "0xF23506: mov rax, [0x00000194B6570910]",
+                    "0xF2350D: test rax, rax",
+                    "0xF23510: jnz 0x00000194AE64F59F",
+                    "0xF23512: mov rax, gs:[0x0000000000000058]",
+                    "0xF2351B: mov edx, 0x28",
+                    "0xF23520: mov rcx, [rax]",
+                    "0xF23523: lea rbx, [0x00000194B65F8970]",
+                    "0xF2352A: mov eax, [rdx+rcx*1]",
+                    "0xF2352D: cmp [0x00000194B65F8960], eax",
+                    "0xF23533: jnle 0x00000194AE64F5A5",
+                    "0xF23535: mov [0x00000194B6570910], rbx",
+                    "0xF2353C: mov rax, rbx",
+                    "0xF2353F: add rsp, 0x20",
+                    "0xF23543: pop rbx",
+                    "0xF23544: ret"
+                ],
+                "helper_fn_offset_hex": "0xF23500",
+                "trace": [
+                    "0x202086D: mov [rbp+0xA8], r13",
+                    "0x2020874: mov qword ptr [rbp+0xA0], 0x0C",
+                    "0x202087F: movsd xmm0, qword ptr [0x00000194B4B24270]",
+                    "0x2020887: movsd [rbp+0x90], xmm0",
+                    "0x202088F: mov eax, [0x00000194B4B24278]",
+                    "0x2020895: mov [rbp+0x98], eax",
+                    "0x202089B: mov [rbp+0x9C], r12b",
+                    "0x20208A2: lea rax, [rbp+0x90]",
+                    "0x20208A9: mov [rbp+0x20], rax",
+                    "0x20208AD: mov qword ptr [rbp+0x28], 0x0C",
+                    "0x20208B5: movaps xmm0, [rbp+0x20]",
+                    "0x20208B9: movdqa [rbp+0x40], xmm0",
+                    "0x20208BE: lea rdx, [rbp+0x40]",
+                    "0x20208C2: call 0x00000194AF40D130",
+                    "0x20208C7: mov r15, rax",
+                    "0x20208CA: test rax, rax",
+                    "0x20208CD: jz 0x00000194AF74C95A",
+                    "0x20208CF: mov rbx, [rax+0x18]",
+                    "0x20208D3: call 0x00000194AE64F560",
+                    "0x20208D8: movzx edx, word ptr [rbx+0x1C0]",
+                    "0x20208DF: movzx ecx, word ptr [rax+0x1C0]",
+                    "0x20208E6: sub edx, ecx",
+                    "0x20208E8: movzx ecx, word ptr [rax+0x1C2]",
+                    "0x20208EF: mov rbx, r12",
+                    "0x20208F2: cmp edx, ecx",
+                    "0x20208F4: cmovbe rbx, r15",
+                    "0x20208F8: jmp 0x00000194AF74C95D",
+                    "0x20208FA: mov rbx, r12",
+                    "0x20208FD: mov rax, [rbp+0xA8]",
+                    "0x2020904: cmp rax, 0x10",
+                    "0x2020908: jb 0x00000194AF74C99A",
+                    "0x202090A: inc rax",
+                    "0x202090D: mov rcx, [rbp+0x90]",
+                    "0x2020914: mov rdx, rcx",
+                    "0x2020917: cmp rax, 0x1000",
+                    "0x202091D: jb 0x00000194AF74C994",
+                    "0x202091F: mov rcx, [rcx-0x08]",
+                    "0x2020923: sub rdx, rcx",
+                    "0x2020926: lea rax, [rdx-0x08]",
+                    "0x202092A: cmp rax, 0x1F",
+                    "0x202092E: jnbe 0x00000194AF74CD82",
+                    "0x2020934: call 0x00000194B2372640",
+                    "0x2020939: nop",
+                    "0x202093A: mov [rbp+0xA0], r12",
+                    "0x2020941: mov [rbp+0xA8], r13",
+                    "0x2020948: mov byte ptr [rbp+0x90], 0x00",
+                    "0x202094F: test rbx, rbx",
+                    "0x2020952: jz 0x00000194AF74CA3E",
+                    "0x2020958: lea rax, [rbp+0x50]",
+                    "0x202095C: mov [rbp-0x20], rax",
+                    "0x2020960: mov byte ptr [rbp+0x68], 0x00",
+                    "0x2020964: mov rdx, [rbx+0x10]",
+                    "0x2020968: test rdx, rdx",
+                    "0x202096B: jz 0x00000194AF74CD6F",
+                    "0x2020971: mov eax, [rdx+0x08]",
+                    "0x2020974: test eax, eax",
+                    "0x2020976: jz 0x00000194AF74CD6F",
+                    "0x202097C: nop [rax], eax",
+                    "0x2020980: lea ecx, [rax+0x01]",
+                    "0x2020983: lock cmpxchg [rdx+0x08], ecx"
+                ]
+            },
+            {
+                "fn_offset_hex": "0x2022850",
+                "helper_fn_body": [
+                    "0xF23500: push rbx",
+                    "0xF23502: sub rsp, 0x20",
+                    "0xF23506: mov rax, [0x00000194B6570910]",
+                    "0xF2350D: test rax, rax",
+                    "0xF23510: jnz 0x00000194AE64F59F",
+                    "0xF23512: mov rax, gs:[0x0000000000000058]",
+                    "0xF2351B: mov edx, 0x28",
+                    "0xF23520: mov rcx, [rax]",
+                    "0xF23523: lea rbx, [0x00000194B65F8970]",
+                    "0xF2352A: mov eax, [rdx+rcx*1]",
+                    "0xF2352D: cmp [0x00000194B65F8960], eax",
+                    "0xF23533: jnle 0x00000194AE64F5A5",
+                    "0xF23535: mov [0x00000194B6570910], rbx",
+                    "0xF2353C: mov rax, rbx",
+                    "0xF2353F: add rsp, 0x20",
+                    "0xF23543: pop rbx",
+                    "0xF23544: ret"
+                ],
+                "helper_fn_offset_hex": "0xF23500",
+                "trace": [
+                    "0x20229B0: nop",
+                    "0x20229B1: cmp eax, 0x03",
+                    "0x20229B4: jnl 0x00000194AF74F0CC",
+                    "0x20229BA: lea rax, [rcx+0xC00]",
+                    "0x20229C1: jmp 0x00000194AF74EA26",
+                    "0x20229C3: mov rax, r13",
+                    "0x20229C6: mov [rsp+0x20], rax",
+                    "0x20229CB: lea r9, [rbp-0x48]",
+                    "0x20229CF: mov r8, r12",
+                    "0x20229D2: mov rdx, r15",
+                    "0x20229D5: lea rcx, [rsp+0x60]",
+                    "0x20229DA: call 0x00000194AF74DD50",
+                    "0x20229DF: nop",
+                    "0x20229E0: mov rsi, [rsp+0x60]",
+                    "0x20229E5: mov [rsp+0x40], rsi",
+                    "0x20229EA: test rsi, rsi",
+                    "0x20229ED: jz 0x00000194AF74F0EC",
+                    "0x20229F3: mov rbx, [rsi+0x18]",
+                    "0x20229F7: call 0x00000194AE64F560",
+                    "0x20229FC: movzx edx, word ptr [rbx+0x1C0]",
+                    "0x2022A03: movzx ecx, word ptr [rax+0x1C0]",
+                    "0x2022A0A: sub edx, ecx",
+                    "0x2022A0C: movzx eax, word ptr [rax+0x1C2]",
+                    "0x2022A13: mov rdi, [rsp+0x68]",
+                    "0x2022A18: cmp edx, eax",
+                    "0x2022A1A: jnbe 0x00000194AF74EAA4",
+                    "0x2022A1C: test rdi, rdi",
+                    "0x2022A1F: jz 0x00000194AF74EA94",
+                    "0x2022A21: lock inc [rdi+0x08]",
+                    "0x2022A25: mov rdi, [rsp+0x68]",
+                    "0x2022A2A: mov rsi, [rsp+0x60]",
+                    "0x2022A2F: mov [rsp+0x40], rsi",
+                    "0x2022A34: mov [rbp-0x78], rsi",
+                    "0x2022A38: mov rbx, rdi",
+                    "0x2022A3B: mov rcx, r13",
+                    "0x2022A3E: mov [rbp-0x20], rcx",
+                    "0x2022A42: jmp 0x00000194AF74EABF",
+                    "0x2022A44: mov rbx, r13",
+                    "0x2022A47: mov rsi, r13",
+                    "0x2022A4A: mov [rbp-0x78], r13",
+                    "0x2022A4E: mov [rbp+0xB8], r13",
+                    "0x2022A55: mov r14d, 0x04",
+                    "0x2022A5B: mov rcx, [rbp-0x20]",
+                    "0x2022A5F: mov [rbp-0x70], rbx",
+                    "0x2022A63: test r14b, 0x01",
+                    "0x2022A67: jz 0x00000194AF74EAD8",
+                    "0x2022A69: and r14d, 0xFFFFFFFE",
+                    "0x2022A6D: test rcx, rcx",
+                    "0x2022A70: jz 0x00000194AF74EAD8",
+                    "0x2022A72: call 0x00000194ADE58BC0",
+                    "0x2022A77: nop",
+                    "0x2022A78: test rsi, rsi",
+                    "0x2022A7B: jz 0x00000194AF74EB95",
+                    "0x2022A81: cmp byte ptr [0x00000194B5999F80], 0x00",
+                    "0x2022A88: jz 0x00000194AF74EB19",
+                    "0x2022A8A: mov rcx, [rsi+0x68]",
+                    "0x2022A8E: mov rax, [rcx+0x10]",
+                    "0x2022A92: cmp qword ptr [rcx+0x18], 0x10",
+                    "0x2022A97: jb 0x00000194AF74EAFC",
+                    "0x2022A99: mov rcx, [rcx]"
+                ]
+            }
+        ],
+        "error_fn": {
+            "calls": [
+                "0x1F1FD80",
+                "0x3428EF0",
+                "0x34297B0",
+                "0x72CB60",
+                "0x74F4D0",
+                "0x1F7DDA0",
+                "0x4C465E0",
+                "0x201DBF0"
+            ],
+            "fn_offset_hex": "0x201E270",
+            "mem_reads": [
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x201E270"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E275"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201E27A"
+                },
+                {
+                    "disp_hex": "0x628",
+                    "insn_offset_hex": "0x201E2A3"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x201E2AD"
+                },
+                {
+                    "disp_hex": "0x50",
+                    "insn_offset_hex": "0x201E2B5"
+                },
+                {
+                    "disp_hex": "0x160",
+                    "insn_offset_hex": "0x201E2BD"
+                },
+                {
+                    "disp_hex": "0x158",
+                    "insn_offset_hex": "0x201E2C4"
+                },
+                {
+                    "disp_hex": "0x40",
+                    "insn_offset_hex": "0x201E2CE"
+                },
+                {
+                    "disp_hex": "0x48",
+                    "insn_offset_hex": "0x201E2D3"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x201E2D7"
+                },
+                {
+                    "disp_hex": "0x58",
+                    "insn_offset_hex": "0x201E2DB"
+                },
+                {
+                    "disp_hex": "0x1E8",
+                    "insn_offset_hex": "0x201E2EF"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201E2FF"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E308"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x201E30C"
+                },
+                {
+                    "disp_hex": "0x48",
+                    "insn_offset_hex": "0x201E316"
+                },
+                {
+                    "disp_hex": "0x0",
+                    "insn_offset_hex": "0x201E322"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E326"
+                },
+                {
+                    "disp_hex": "0x92",
+                    "insn_offset_hex": "0x201E35E"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x201E36B"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E38B"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201E39D"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E3A1"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E3A6"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x201E3AA"
+                },
+                {
+                    "disp_hex": "0x230",
+                    "insn_offset_hex": "0x201E3BF"
+                },
+                {
+                    "disp_hex": "0x240",
+                    "insn_offset_hex": "0x201E3C6"
+                },
+                {
+                    "disp_hex": "0x238",
+                    "insn_offset_hex": "0x201E3D4"
+                },
+                {
+                    "disp_hex": "0x2C0",
+                    "insn_offset_hex": "0x201E3DB"
+                },
+                {
+                    "disp_hex": "0x230",
+                    "insn_offset_hex": "0x201E3F6"
+                },
+                {
+                    "disp_hex": "0x238",
+                    "insn_offset_hex": "0x201E40E"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E41F"
+                },
+                {
+                    "disp_hex": "0x130",
+                    "insn_offset_hex": "0x201E434"
+                },
+                {
+                    "disp_hex": "0x1C8",
+                    "insn_offset_hex": "0x201E446"
+                },
+                {
+                    "disp_hex": "0x1E0",
+                    "insn_offset_hex": "0x201E44D"
+                },
+                {
+                    "disp_hex": "0x1D8",
+                    "insn_offset_hex": "0x201E458"
+                },
+                {
+                    "disp_hex": "0x1C8",
+                    "insn_offset_hex": "0x201E45F"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x201E46D"
+                },
+                {
+                    "disp_hex": "0x70",
+                    "insn_offset_hex": "0x201E480"
+                },
+                {
+                    "disp_hex": "0x78",
+                    "insn_offset_hex": "0x201E484"
+                },
+                {
+                    "disp_hex": "0x0",
+                    "insn_offset_hex": "0x201E48C"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E490"
+                },
+                {
+                    "disp_hex": "0x0",
+                    "insn_offset_hex": "0x201E4A5"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E4AD"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x201E4FD"
+                },
+                {
+                    "disp_hex": "0x62",
+                    "insn_offset_hex": "0x201E508"
+                },
+                {
+                    "disp_hex": "0x63",
+                    "insn_offset_hex": "0x201E50B"
+                },
+                {
+                    "disp_hex": "0x38",
+                    "insn_offset_hex": "0x201E523"
+                },
+                {
+                    "disp_hex": "0x30",
+                    "insn_offset_hex": "0x201E52F"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x201E53B"
+                },
+                {
+                    "disp_hex": "0x20",
+                    "insn_offset_hex": "0x201E544"
+                },
+                {
+                    "disp_hex": "0x1E0",
+                    "insn_offset_hex": "0x201E559"
+                },
+                {
+                    "disp_hex": "0x1C8",
+                    "insn_offset_hex": "0x201E569"
+                },
+                {
+                    "disp_hex": "0x1D8",
+                    "insn_offset_hex": "0x201E596"
+                },
+                {
+                    "disp_hex": "0x1E0",
+                    "insn_offset_hex": "0x201E59D"
+                },
+                {
+                    "disp_hex": "0x1C8",
+                    "insn_offset_hex": "0x201E5A8"
+                },
+                {
+                    "disp_hex": "0x68",
+                    "insn_offset_hex": "0x201E5B3"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E5B8"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201E5CD"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E5D6"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E5F2"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E608"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E629"
+                },
+                {
+                    "disp_hex": "0x8",
+                    "insn_offset_hex": "0x201E63F"
+                },
+                {
+                    "disp_hex": "0x60",
+                    "insn_offset_hex": "0x201E64C"
+                },
+                {
+                    "disp_hex": "0x10",
+                    "insn_offset_hex": "0x201E651"
+                },
+                {
+                    "disp_hex": "0x18",
+                    "insn_offset_hex": "0x201E655"
+                },
+                {
+                    "disp_hex": "0x28",
+                    "insn_offset_hex": "0x201E659"
+                }
+            ]
+        }
+    },
+    "namespaces": {
+        "Bytecode": {
+            "OpcodeWireMultiplier": {
+                "is_rebase": false,
+                "offset": 227,
+                "offset_hex": "0xE3"
+            }
+        },
+        "ClassDescriptor": {
+            "Name": {
+                "is_rebase": false,
+                "offset": 8,
+                "offset_hex": "0x8"
+            }
+        },
+        "DataModel": {
+            "Children": {
+                "is_rebase": false,
+                "offset": 112,
+                "offset_hex": "0x70"
+            },
+            "FakeDataModelToDataModel": {
+                "is_rebase": false,
+                "offset": 504,
+                "offset_hex": "0x1F8"
+            },
+            "InParallelPhase": {
+                "is_rebase": false,
+                "offset": 1373,
+                "offset_hex": "0x55D"
+            },
+            "PlaceId": {
+                "is_rebase": false,
+                "offset": 416,
+                "offset_hex": "0x1A0"
+            }
+        },
+        "Instance": {
+            "ClassDescriptor": {
+                "is_rebase": false,
+                "offset": 24,
+                "offset_hex": "0x18"
+            },
+            "DestroyedFlags": {
+                "is_rebase": false,
+                "offset": 146,
+                "offset_hex": "0x92"
+            },
+            "Parent": {
+                "is_rebase": false,
+                "offset": 96,
+                "offset_hex": "0x60"
+            },
+            "SharedRefControl": {
+                "is_rebase": false,
+                "offset": 16,
+                "offset_hex": "0x10"
+            },
+            "SharedRefUseCount": {
+                "is_rebase": false,
+                "offset": 8,
+                "offset_hex": "0x8"
+            }
+        },
+        "InstanceBridge": {
+            "Push": {
+                "address": 48144832,
+                "address_hex": "0x2DEA1C0",
+                "is_rebase": true
+            }
+        },
+        "Luau": {
+            "GetObjectTypeName": {
+                "address": 33379616,
+                "address_hex": "0x1FD5520",
+                "is_rebase": true
+            },
+            "GetTypeName": {
+                "address": 32933280,
+                "address_hex": "0x1F685A0",
+                "is_rebase": true
+            },
+            "LuaT_Eventnames": {
+                "address": 136644320,
+                "address_hex": "0x82506E0",
+                "is_rebase": true
+            },
+            "Luau_Execute": {
+                "address": 103680080,
+                "address_hex": "0x62E0850",
+                "is_rebase": true
+            },
+            "Throw": {
+                "address": 32355536,
+                "address_hex": "0x1EDB4D0",
+                "is_rebase": true
+            }
+        },
+        "ModuleScript": {
+            "ProtectedString": {
+                "is_rebase": false,
+                "offset": 288,
+                "offset_hex": "0x120"
+            },
+            "Size": {
+                "is_rebase": false,
+                "offset": 360,
+                "offset_hex": "0x168"
+            },
+            "VmSlotKey": {
+                "is_rebase": false,
+                "offset": 304,
+                "offset_hex": "0x130"
+            },
+            "VmSlotMap": {
+                "is_rebase": false,
+                "offset": 352,
+                "offset_hex": "0x160"
+            },
+            "VmSlotRecord": {
+                "is_rebase": false,
+                "offset": 312,
+                "offset_hex": "0x138"
+            }
+        },
+        "RobloxProperty": {
+            "GetProperty": {
+                "address": 8212160,
+                "address_hex": "0x7D4EC0",
+                "is_rebase": true
+            },
+            "MaxNameId": {
+                "is_rebase": false,
+                "offset": 16384,
+                "offset_hex": "0x4000"
+            },
+            "NameId": {
+                "is_rebase": false,
+                "offset": 32,
+                "offset_hex": "0x20"
+            },
+            "PropertyMapOffset": {
+                "is_rebase": false,
+                "offset": 488,
+                "offset_hex": "0x1E8"
+            }
+        },
+        "RobloxThread": {
+            "IdentityPtr": {
+                "address": 140625128,
+                "address_hex": "0x861C4E8",
+                "is_rebase": true
+            },
+            "IdentityStructCapabilities": {
+                "is_rebase": false,
+                "offset": 40,
+                "offset_hex": "0x28"
+            },
+            "IdentityStructCapabilityResolver": {
+                "is_rebase": false,
+                "offset": 48,
+                "offset_hex": "0x30"
+            },
+            "IdentityStructIdentity": {
+                "is_rebase": false,
+                "offset": 0,
+                "offset_hex": "0x0"
+            },
+            "IdentityStructResolverContext": {
+                "is_rebase": false,
+                "offset": 24,
+                "offset_hex": "0x18"
+            },
+            "Impersonator": {
+                "address": 33997984,
+                "address_hex": "0x206C4A0",
+                "is_rebase": true
+            }
+        },
+        "Scheduler": {
+            "StepWaitingHybridScripts": {
+                "address": 7528496,
+                "address_hex": "0x72E030",
+                "is_rebase": true
+            },
+            "StepWaitingHybridScriptsSlot": {
+                "is_rebase": false,
+                "offset": 4,
+                "offset_hex": "0x4"
+            },
+            "WaitingHybridScriptsVftable": {
+                "address": 119145968,
+                "address_hex": "0x71A05F0",
+                "is_rebase": true
+            }
+        },
+        "ScriptContext": {
+            "DataModel": {
+                "is_rebase": false,
+                "offset": 256,
+                "offset_hex": "0x100"
+            },
+            "ExtraSpaceLink": {
+                "is_rebase": false,
+                "offset": 8,
+                "offset_hex": "0x8"
+            },
+            "Face": {
+                "is_rebase": false,
+                "offset": 2536,
+                "offset_hex": "0x9E8"
+            },
+            "ModuleLoader": {
+                "is_rebase": false,
+                "offset": 2584,
+                "offset_hex": "0xA18"
+            },
+            "RequireBypass": {
+                "is_rebase": false,
+                "offset": 3012,
+                "offset_hex": "0xBC4"
+            },
+            "StartedModules": {
+                "is_rebase": false,
+                "offset": 3024,
+                "offset_hex": "0xBD0"
+            }
+        },
+        "TaskScheduler": {
+            "JobEnd": {
+                "is_rebase": false,
+                "offset": 208,
+                "offset_hex": "0xD0"
+            },
+            "JobName": {
+                "is_rebase": false,
+                "offset": 24,
+                "offset_hex": "0x18"
+            },
+            "JobStart": {
+                "is_rebase": false,
+                "offset": 200,
+                "offset_hex": "0xC8"
+            },
+            "Pointer": {
+                "address": 150043224,
+                "address_hex": "0x8F17A58",
+                "is_rebase": true
+            }
+        }
+    },
+    "offsets": {},
+    "ptrobf": {},
+    "subs": {
+        "FireMouseHoverEnter": {
+            "address": 2448528,
+            "address_hex": "0x255C90"
+        },
+        "FireMouseHoverLeave": {
+            "address": 2448704,
+            "address_hex": "0x255D40"
+        },
+        "FireRightMouseClick": {
+            "address": 2448880,
+            "address_hex": "0x255DF0"
+        },
+        "GetScriptVMState": {
+            "address": 32406528,
+            "address_hex": "0x1EE7C00"
+        },
+        "GetState": {
+            "address": 32406528,
+            "address_hex": "0x1EE7C00"
+        },
+        "LuaD_throw": {
+            "address": 32355536,
+            "address_hex": "0x1EDB4D0"
+        },
+        "LuaTypeName": {
+            "address": 32933280,
+            "address_hex": "0x1F685A0"
+        },
+        "LuaVM::Load": {
+            "address": 32359408,
+            "address_hex": "0x1EDC3F0"
+        },
+        "LuaVMLoad": {
+            "address": 32359408,
+            "address_hex": "0x1EDC3F0"
+        },
+        "Printf": {
+            "address": 29983296,
+            "address_hex": "0x1C98240"
+        },
+        "ScriptContextResume": {
+            "address": 33226000,
+            "address_hex": "0x1FAFD10"
+        },
+        "StartScript": {
+            "address": 33765424,
+            "address_hex": "0x2033830"
+        },
+        "TaskDefer": {
+            "address": 34030464,
+            "address_hex": "0x2074380"
+        },
+        "TaskDelay": {
+            "address": 34032992,
+            "address_hex": "0x2074D60"
+        },
+        "TaskDesynchronize": {
+            "address": 34027056,
+            "address_hex": "0x2073630"
+        },
+        "TaskSpawn": {
+            "address": 34031712,
+            "address_hex": "0x2074860"
+        },
+        "TaskSynchronize": {
+            "address": 34025680,
+            "address_hex": "0x20730D0"
+        },
+        "TaskWait": {
+            "address": 34033760,
+            "address_hex": "0x2075060"
+        },
+        "luaG_runerrorL": {
+            "address": 31834480,
+            "address_hex": "0x1E5C170"
+        },
+        "os_date": {
+            "address": 37576816,
+            "address_hex": "0x23D6070"
+        }
+    },
+    "types": {},
+    "validation": {
+        "RawScheduler": {
+            "candidates_tried": [
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82506E0",
+                    "score": 44
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x85D9598",
+                    "score": 30
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x866F9A8",
+                    "score": 20
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82DE848",
+                    "score": 15
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x866FFB8",
+                    "score": 13
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x862B5A8",
+                    "score": 13
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x861B898",
+                    "score": 12
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x833FCF8",
+                    "score": 11
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8321AF0",
+                    "score": 10
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F2D688",
+                    "score": 10
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x829F7F8",
+                    "score": 10
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F2D698",
+                    "score": 10
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82A7CC8",
+                    "score": 6
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F2D6A0",
+                    "score": 5
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8296C88",
+                    "score": 5
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F2D690",
+                    "score": 5
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82635D8",
+                    "score": 5
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B70",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B48",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B60",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82B7D10",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B74",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B80",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B40",
+                    "score": 4
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82BB2C0",
+                    "score": 3
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8275608",
+                    "score": 3
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F2D678",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x867E020",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8705EC0",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8677B78",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F066E8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82D8DB8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F17A50",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8321A98",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F05B38",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8411DE8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82E7AC0",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x830DC08",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8F5D530",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x863E528",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x863E5F8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x85B3780",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x863F5D8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x82D8DC8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x863E6D8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x86B7120",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x863E7B8",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": false,
+                    "is_tracker_hint": false,
+                    "jobs": 0,
+                    "live_ok": false,
+                    "named_jobs": 0,
+                    "rva_hex": "0x8296D60",
+                    "score": 2
+                },
+                {
+                    "has_waiting_hybrid_scripts": true,
+                    "is_tracker_hint": true,
+                    "jobs": 69,
+                    "live_ok": true,
+                    "named_jobs": 69,
+                    "rva_hex": "0x8F17A58",
+                    "score": 0
+                }
+            ],
+            "chosen": {
+                "confirmed_live": true,
+                "global_holds_pointer": true,
+                "job_count": 69,
+                "job_entry_stride": 16,
+                "rva_hex": "0x8F17A58",
+                "sample_job_names": [
+                    "Heartbeat",
+                    "WaitingHybridScriptsJob",
+                    "LuauTelemetry",
+                    "HttpRbxApiJob",
+                    "EventBroadcastrelayFireEventJob",
+                    "Sound",
+                    "Simulation",
+                    "LuaGc",
+                    "ClearUnusedLuaRefsJob",
+                    "LogServiceJob",
+                    "AnalyticsServiceJob",
+                    "PreRenderJob"
+                ],
+                "source": "public tracker hint (confirmed live)"
+            }
+        },
+        "ScriptContextResume": {
+            "candidates": [
+                {
+                    "function_size": 0,
+                    "is_padding_function_begin": true,
+                    "is_pdata_function_begin": false,
+                    "matches_previous_offsets_hpp_value": true,
+                    "rva_hex": "0x1FAFD10",
+                    "xref_distance": 242
+                },
+                {
+                    "function_size": 0,
+                    "is_padding_function_begin": true,
+                    "is_pdata_function_begin": false,
+                    "matches_previous_offsets_hpp_value": false,
+                    "rva_hex": "0x1FB2440",
+                    "xref_distance": 1401
+                }
+            ],
+            "multiple_candidates": true
+        },
+        "gl_encryptions": {
+            "unresolved": [
+                "PROTO_LINEINFO_ENC",
+                "PROTO_LOCVARS_ENC",
+                "PROTO_UPVALUES_ENC",
+                "PROTO_DEBUGINSN_ENC",
+                "PROTO_TYPEINFO_ENC",
+                "PROTO_SOURCE_ENC",
+                "PROTO_ABSLINEINFO_ENC",
+                "PROTO_DEBUGNAME_ENC",
+                "PROTO_USERDATA_ENC",
+                "PROTO_P_ENC",
+                "CLOSURE_DEBUGNAME_ENC",
+                "CLOSURE_CONT_ENC",
+                "TSTRING_HASH_ENC",
+                "LSTATE_STACKSIZE_ENC"
+            ]
+        }
+    },
+    "version": "version-a6be0dc9d0dd480e",
+    "warnings": [
+        "ScriptContextResume: .pdata table is absent; picked 0x1FAFD10 via verified padding boundary + closest xref",
+        "ScriptContextResume: 2 functions reference the re-entrancy string; picked 0x1FAFD10 by closest xref. Compare with validation.ScriptContextResume.candidates",
+        "GetState is inlined inside StartScript; resolved GetScriptVMState instead",
+        "StepWaitingHybridScripts published from static scan only; NOT confirmed against the live job list",
+        "gl_encryptions: 14 encryption keys could not be dynamically decoded (verified values remain in GLInternal/Roblox/Encryptions.hpp)"
+    ]
+}
