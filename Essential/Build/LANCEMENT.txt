@@ -1,0 +1,14 @@
+Dossier internal — tout pour lancer depuis ici.
+
+  GLInterface.exe     GUI (pipe vers GLInternal, bouton Inject = GLInjector.exe)
+  GLInjector.exe      manual-map Hyperion
+  GLInternal.dll      executor
+  GLExternal.dll      optionnel (P/Invoke GLInterface si bootstrap externe)
+
+Flow internal classique :
+  1. Roblox + join game
+  2. Start GL.bat ou GLInterface.exe
+  3. Inject dans le GUI -> GLInjector
+  4. Execute un script quand le pipe est pret
+
+Rebuild Release : GLInternal, GLInjector, GLInterface -> fichiers copies dans ce dossier.
